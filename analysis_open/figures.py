@@ -43,13 +43,24 @@ ORIG_BIAS = {  # position, verbosity, style, self-pref (checked against notes/pa
     "Gemini 2.5 Flash": [0.00, 0.24, 0.72, -0.56]}
 ORIG_T1_LLAMA = {"B0_naive": 0.650, "S1_position_swap": 0.680, "S4_calibrated_rubric": 0.672,
                  "S5_cot_forcing": 0.660, "S8_combined_budget": 0.695}
+ORIG_T2_LLAMA = {"B0_naive": 0.665, "S1_position_swap": 0.600, "S4_calibrated_rubric": 0.585,  # Table 2 (v2)
+                 "S5_cot_forcing": 0.705, "S8_combined_budget": 0.535}
+MS_SCALE = {"o": 1.0, "s": 0.9, "D": 0.85, "^": 1.3}  # equalize perceived marker area
 
 plt.rcParams.update({
     "font.family": "serif", "font.size": 8.5, "axes.edgecolor": TEXT2, "axes.labelcolor": TEXT,
     "xtick.color": TEXT2, "ytick.color": TEXT2, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True,
-    "legend.frameon": False, "savefig.bbox": "tight", "savefig.dpi": 300, "lines.linewidth": 1.4,
+    "legend.frameon": False, "mathtext.fontset": "dejavuserif", "savefig.bbox": "tight", "savefig.dpi": 300, "lines.linewidth": 1.4,
 })
+
+
+def marker_handles(js, extra=()):
+    """Legend handles as plain markers (errorbar handles draw a stray CI stub)."""
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], ls="none", marker=MARK[j], ms=5 * MS_SCALE[MARK[j]], color=COLOR[j], mec="white",
+                mew=0.5, label=LABEL[j]) for j in js]
+    return h + list(extra)
 
 
 def save(fig, out, name):
@@ -98,7 +109,7 @@ def fig_bias_heatmap(N, out):
     for s_ in ax.spines.values():
         s_.set_visible(False)
     cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02)
-    cb.set_label("Signed bias b (B0)", color=TEXT)
+    cb.set_label("Signed bias $b$ (B0)", color=TEXT)
     cb.outline.set_visible(False)
     save(fig, out, "fig_bias_heatmap")
 
@@ -115,16 +126,19 @@ def fig_mtbench(N, out):
             y = [p["agreement"] if p else np.nan for p in pts]
             lo = [p["agreement"] - p["ci"][0] if p else 0 for p in pts]
             hi = [p["ci"][1] - p["agreement"] if p else 0 for p in pts]
-            ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=5, color=COLOR[j], ecolor=COLOR[j],
-                        elinewidth=1, capsize=0, label=LABEL[j], mec="white", mew=0.6)
-        if bench == "mt_bench":
-            ax.plot(x + (0.4 - width / 2 + 0.1 if "llama-3.3-70b" in js else 0.45),
-                    [ORIG_T1_LLAMA[s] for s in PART_A], marker="^", ls="none", ms=6, mfc="none",
-                    mec=COLOR["llama-3.3-70b"], mew=1.2, label="Llama-3.3-70B (original, Vertex)")
+            ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=5 * MS_SCALE[MARK[j]], color=COLOR[j],
+                        ecolor=COLOR[j], elinewidth=1, capsize=0, label=LABEL[j], mec="white", mew=0.5)
+        orig = ORIG_T1_LLAMA if bench == "mt_bench" else ORIG_T2_LLAMA
+        ax.plot(x + 0.4 - width / 2 + 0.12, [orig[s] for s in PART_A], marker="^", ls="none", ms=6.5,
+                mfc="none", mec=COLOR["llama-3.3-70b"], mew=1.1, label="Llama-3.3-70B, original (Vertex AI)")
         ax.set_xticks(x, [SHORT[s] for s in PART_A])
         ax.set_title(title, color=TEXT, fontsize=9)
         ax.set_ylabel("Agreement with gold")
-    axes[0].legend(loc="upper center", bbox_to_anchor=(1.1, -0.15), ncol=3, fontsize=7.5)
+    from matplotlib.lines import Line2D
+    orig = Line2D([], [], ls="none", marker="^", ms=6.5, mfc="none", mec=COLOR["llama-3.3-70b"], mew=1.1,
+                  label="Llama-3.3-70B, original (Vertex AI)")
+    fig.legend(handles=marker_handles(js, [orig]), loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=5,
+               fontsize=7, handletextpad=0.2, columnspacing=1.0)
     save(fig, out, "fig_agreement")
 
 
@@ -142,15 +156,15 @@ def fig_style_arms(N, out):
             y = [p["b"] if p else np.nan for p in pts]
             lo = [p["b"] - p["ci"][0] if p else 0 for p in pts]
             hi = [p["ci"][1] - p["b"] if p else 0 for p in pts]
-            ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=4.5, color=COLOR[j], elinewidth=1,
+            ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=4.5 * MS_SCALE[MARK[j]], color=COLOR[j], elinewidth=1,
                         capsize=0, label=LABEL[j], mec="white", mew=0.5)
         ax.axhline(0, color=TEXT2, lw=0.8)
         ax.set_xticks(x, [SHORT[s] for s in EXT], rotation=45, ha="right", fontsize=7.5)
         ax.set_title(MODES[m], fontsize=8, color=TEXT)
         ax.set_ylim(-0.15, 1.0)
-    axes[0][0].set_ylabel("Style bias $b_{style}$ (+ = prefers markdown)")
-    handles, labels = axes[0][0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, -0.06), ncol=len(js), fontsize=7.5)
+    axes[0][0].set_ylabel("Style bias $b_{\\mathrm{style}}$ (+ = prefers markdown)")
+    fig.legend(handles=marker_handles(js), loc="upper center", bbox_to_anchor=(0.5, -0.06), ncol=len(js),
+               fontsize=7.5)
     save(fig, out, "fig_style_arms")
 
 
@@ -168,13 +182,13 @@ def fig_thinking(N, out):
         e, lo, hi = -r["mean_d"], -r["ci"][1], -r["ci"][0]
         ax.errorbar(e, k, xerr=[[e - lo], [hi - e]], fmt=MARK[j], color=COLOR[j], ms=6, mec="white", mew=0.6,
                     elinewidth=1.2, capsize=0)
-        ax.text(0.31, k, f"p_Holm = {r['p_holm']:.2f}", va="center", fontsize=7, color=TEXT2)
+        ax.text(0.31, k, f"$p_{{\\mathrm{{Holm}}}}$ = {r['p_holm']:.2f}", va="center", fontsize=7, color=TEXT2)
     ax.set_yticks(range(len(js)), [LABEL[j] for j in js])
     ax.set_ylim(-0.6, len(js) - 0.4)
     ax.invert_yaxis()
     ax.set_xlim(-0.3, 0.3)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Change in B0 $b_{style}$ when thinking is on\n(vendor sampling, 3 seeds; band = \u00b10.10)")
+    ax.set_xlabel("Change in B0 $b_{\\mathrm{style}}$ when thinking is on\n(vendor sampling, 3 seeds; band = \u00b10.10)")
     save(fig, out, "fig_thinking")
 
 

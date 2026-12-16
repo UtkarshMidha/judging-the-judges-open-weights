@@ -123,15 +123,17 @@ def tab_style(N):
             vals = [N.get(f"style|{j}|{mode}|{s}") for s in EXT]
             if not any(vals):
                 continue
-            cells = ["--" if not v else s2(v["b"]) + rf" {{\scriptsize[{m(f'{v['ci'][0]:+.2f}')},{m(f'{v['ci'][1]:+.2f}')}]}}"
-                     for v in vals]
+            # CI on its own line (as in the original's Table 1), so the table fits at full font size
+            cells = ["--" if not v else s2(v["b"]) for v in vals]
+            cis = ["" if not v else rf"{{\scriptsize[{m(f'{v['ci'][0]:+.2f}')},{m(f'{v['ci'][1]:+.2f}')}]}}" for v in vals]
             L.append(f"{LABEL[j]} & {MODE[mode]} & " + " & ".join(cells) + r" \\")
+            L.append(" & & " + " & ".join(cis) + r" \\[2pt]")
     L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table*}"]
     return "\n".join(L)
 
 
 def tab_hyp(N):
-    L = [r"\begin{table*}[t]", r"\centering\small",
+    L = [r"\begin{table*}[t]", r"\centering\small\setlength{\tabcolsep}{3pt}",
          r"\caption{Pre-registered confirmatory tests. H1/H1b: one-sided sign-flip test over 50 question clusters "
          r"of $d_q = s_q(\text{B0}) - s_q(\text{arm})$, Holm within family. H1-acc: S9 minus B0 MT-Bench agreement, "
          r"one-sided 95\% paired-bootstrap lower bound vs.\ margin $-0.03$, Holm. For H1-acc the $b$ columns hold B0 and S9 agreement. Not applicable: B0 $b_{\text{style}}\le 0$.}",
