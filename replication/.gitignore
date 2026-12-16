@@ -20,3 +20,5 @@ paper/main_v2.fls
 paper/main_v2.log
 paper/main_v2.out
 paper/main_v2.run.xml
+paper/main_reading.*
+!paper/main_reading.pdf
