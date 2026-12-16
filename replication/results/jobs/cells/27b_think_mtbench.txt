@@ -1,1 +1,0 @@
---mode think_vendor --seed 0 --strategies S9_S5_normalize_cot,S10_ignore_formatting,S9_normalize,S8_combined_budget,S5_cot_forcing,B0_naive --benchmarks mt_bench
