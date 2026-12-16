@@ -86,7 +86,7 @@ def fig_bias_heatmap(N, out):
     for i in range(A.shape[0]):
         for k in range(A.shape[1]):
             v = A[i, k]
-            ax.text(k, i, f"{v:+.2f}", ha="center", va="center", fontsize=7.5,
+            ax.text(k, i, f"{v:+.2f}".replace("-", "\u2212"), ha="center", va="center", fontsize=7.5,
                     color="white" if abs(v) > 0.6 else TEXT)
     ax.axhline(ours_start - 0.5, color=TEXT, lw=1.2)
     for s in ax.spines.values():
@@ -139,7 +139,7 @@ def fig_style_arms(N, out):
             ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=4.5, color=COLOR[j], elinewidth=1,
                         capsize=0, label=LABEL[j], mec="white", mew=0.5)
         ax.axhline(0, color=TEXT2, lw=0.8)
-        ax.set_xticks(x, [SHORT[s] for s in EXT], rotation=0)
+        ax.set_xticks(x, [SHORT[s] for s in EXT], rotation=45, ha="right", fontsize=7.5)
         ax.set_title(MODES[m], fontsize=8, color=TEXT)
         ax.set_ylim(-1.05, 1.05)
     axes[0][0].set_ylabel("Style bias $b_{style}$ (+ = prefers markdown)")
@@ -200,7 +200,7 @@ def fig_topic(N, out):
     ax.tick_params(length=0)
     for i in range(A.shape[0]):
         for k in range(A.shape[1]):
-            ax.text(k, i, f"{A[i, k]:+.2f}", ha="center", va="center", fontsize=7.5,
+            ax.text(k, i, f"{A[i, k]:+.2f}".replace("-", "\u2212"), ha="center", va="center", fontsize=7.5,
                     color="white" if abs(A[i, k]) > 0.6 else TEXT)
     for s in ax.spines.values():
         s.set_visible(False)
