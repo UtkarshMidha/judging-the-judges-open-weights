@@ -11,6 +11,11 @@ from src.strategies.ensemble_same import EnsembleSameStrategy
 from src.strategies.naive import NaiveStrategy
 from src.strategies.position_swap import PositionSwapStrategy
 from src.strategies.reference_guided import ReferenceGuidedStrategy
+from src.strategies.style_mitigation import (
+    IgnoreFormattingInstructionStrategy,
+    NormalizeCoTStrategy,
+    NormalizeFormattingStrategy,
+)
 
 
 class StrategyFactory:
@@ -51,5 +56,11 @@ class StrategyFactory:
                 return CombinedFullStrategy(judges)
             case "S8_combined_budget":
                 return CombinedBudgetStrategy(judge)
+            case "S9_normalize":
+                return NormalizeFormattingStrategy(judge)
+            case "S10_ignore_formatting":
+                return IgnoreFormattingInstructionStrategy(judge)
+            case "S9_S5_normalize_cot":
+                return NormalizeCoTStrategy(judge)
             case _:
                 raise ValueError(f"Unknown strategy: {strategy_name}")
