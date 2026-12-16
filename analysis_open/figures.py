@@ -63,22 +63,25 @@ def judges_in(N):
 
 
 def fig_bias_heatmap(N, out):
-    # Original's 4th column is per-judge SELF-preference; ours is Gemini-vs-Claude preference, a different
-    # quantity, so it is left out of this shared-scale figure (reported in a table instead).
-    cols = ["Position", "Verbosity", "Style"]
+    # 4th column = round-robin self-preference, what the original Figure 1 actually plots
+    # (analysis/analyze_results.py); computable for our Llama judge only (no Qwen-written pairs).
+    cols = ["Position", "Verbosity", "Style", "Self-pref."]
     rows, vals, ours_start = [], [], len(ORIG_BIAS)
     for k, v in ORIG_BIAS.items():
         rows.append(f"{k} (orig.)")
-        vals.append(v[:3])
+        vals.append(v)
     for j in judges_in(N):
         bl = N.get(f"bias|{j}|nothink_t01|B0_naive")
         if not bl:
             continue
         rows.append(f"{LABEL[j]} (ours)")
-        vals.append([bl["position"], bl["verbosity"], bl["style"]])
+        sp = bl.get("rr_pref_llama_family") if j == "llama-3.3-70b" else None
+        vals.append([bl["position"], bl["verbosity"], bl["style"], np.nan if sp is None else sp])
     A = np.array(vals, float)
-    fig, ax = plt.subplots(figsize=(4.6, 0.32 * len(rows) + 0.9))
-    im = ax.imshow(A, cmap=DIVERGING, vmin=-1, vmax=1, aspect="auto")
+    fig, ax = plt.subplots(figsize=(5.2, 0.32 * len(rows) + 0.9))
+    cmap = DIVERGING.copy()
+    cmap.set_bad("#ffffff")
+    im = ax.imshow(np.ma.masked_invalid(A), cmap=cmap, vmin=-1, vmax=1, aspect="auto")
     ax.grid(False)
     ax.set_xticks(range(len(cols)), cols)
     ax.set_yticks(range(len(rows)), rows)
@@ -86,11 +89,14 @@ def fig_bias_heatmap(N, out):
     for i in range(A.shape[0]):
         for k in range(A.shape[1]):
             v = A[i, k]
+            if np.isnan(v):
+                ax.text(k, i, "n/a", ha="center", va="center", fontsize=7, color=TEXT2)
+                continue
             ax.text(k, i, f"{v:+.2f}".replace("-", "\u2212"), ha="center", va="center", fontsize=7.5,
                     color="white" if abs(v) > 0.6 else TEXT)
     ax.axhline(ours_start - 0.5, color=TEXT, lw=1.2)
-    for s in ax.spines.values():
-        s.set_visible(False)
+    for s_ in ax.spines.values():
+        s_.set_visible(False)
     cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02)
     cb.set_label("Signed bias b (B0)", color=TEXT)
     cb.outline.set_visible(False)

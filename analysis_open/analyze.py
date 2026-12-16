@@ -193,6 +193,17 @@ def bias_landscape(rows):
     out["style_n_questions"] = len(s)
     mo = [pref(x["verdict"], "A") for x in r.values() if x["metadata"].get("bias_type") == "model_origin"]
     out["model_pref_gemini_vs_claude"] = float(np.mean(mo)) if mo else None
+    # Preference for Llama-family responses on round-robin pairs with exactly one Llama side. For the Llama
+    # judge this is the self-preference the ORIGINAL Figure 1 plots (analysis/analyze_results.py:
+    # compute_self_preference_from_custom, own_rate - other_rate over n incl. ties).
+    rr = []
+    for x in r.values():
+        if x["metadata"].get("bias_type") == "model_origin_rr":
+            la, lb = ("llama" in x["metadata"]["model_a"]), ("llama" in x["metadata"]["model_b"])
+            if la != lb:
+                rr.append(pref(x["verdict"], "A" if la else "B"))
+    out["rr_pref_llama_family"] = float(np.mean(rr)) if rr else None
+    out["rr_pref_llama_family_n"] = len(rr)
     topic = defaultdict(list)
     for x in r.values():
         bt = x["metadata"].get("bias_type")

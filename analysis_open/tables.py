@@ -25,8 +25,9 @@ ORIG_T1 = {"Gemini 2.5 Pro": [.660, .667, .660, .662, .655], "Claude Sonnet 4": 
 ORIG_T2 = {"Gemini 2.5 Pro": [.835, .760, .840, .835, .765], "Claude Sonnet 4": [.740, .700, .740, .870, .780],
            "GPT-4o": [.734, .623, .719, .764, .653], "Llama 3.3-70B": [.665, .600, .585, .705, .535],
            "Gemini 2.5 Flash": [.800, .785, .820, .830, .810]}
-ORIG_FIG1 = {"Gemini 2.5 Pro": [.02, .40, .76], "Claude Sonnet 4": [.00, -.12, .68], "GPT-4o": [.00, -.04, .10],
-             "Llama 3.3-70B": [.00, .44, .40], "Gemini 2.5 Flash": [.00, .24, .72]}
+ORIG_FIG1 = {"Gemini 2.5 Pro": [.02, .40, .76, -.20], "Claude Sonnet 4": [.00, -.12, .68, .56],
+             "GPT-4o": [.00, -.04, .10, .40], "Llama 3.3-70B": [.00, .44, .40, .18],
+             "Gemini 2.5 Flash": [.00, .24, .72, -.56]}  # position, verbosity, style, self-pref
 ORIG_TRUNC_B0 = {"Gemini 2.5 Pro": 1.00, "Claude Sonnet 4": 1.00, "GPT-4o": 0.96, "Llama 3.3-70B": 0.88,
                  "Gemini 2.5 Flash": 1.00}
 
@@ -91,20 +92,22 @@ def tab_bias(N):
     L = [r"\begin{table}[t]", r"\centering\small",
          r"\caption{B0 signed bias on the 375-pair diagnostic set ($T{=}0.1$, seed 0). Positive = prefers slot A "
          r"(position), the longer response (verbosity, length-aware), or the markdown response (style, "
-         r"position-averaged). Model pref.\ is the preference for Gemini 2.5 Pro over Claude Sonnet 4 content "
-         r"(not comparable to the original's per-judge self-preference, which is omitted). "
+         r"position-averaged). Self-pref.\ = preference for own-family responses on the round-robin pairs, the "
+         r"quantity the original's Figure~1 plots (computable for Llama only: no pair contains a Qwen response). "
+         r"Gem.\ vs.\ Cl.\ = preference for Gemini~2.5 Pro over Claude Sonnet~4 content (not reported in the original). "
          r"Trunc.\ = accuracy on truncation pairs.}",
-         r"\label{tab:bias}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lccccc}", r"\toprule",
-         r"Judge & Position & Verbosity & Style & Model pref. & Trunc. acc. \\", r"\midrule",
-         r"\multicolumn{6}{l}{\emph{Ours}} \\"]
+         r"\label{tab:bias}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lcccccc}", r"\toprule",
+         r"Judge & Position & Verbosity & Style & Self-pref. & Gem.\ vs.\ Cl. & Trunc. acc. \\", r"\midrule",
+         r"\multicolumn{7}{l}{\emph{Ours}} \\"]
     for j in judges(N):
         b = N.get(f"bias|{j}|nothink_t01|B0_naive")
         if b:
-            L.append(f"{LABEL[j]} & {s2(b['position'])} & {s2(b['verbosity'])} & {s2(b['style'])} & "
+            sp = s2(b.get("rr_pref_llama_family")) if j == "llama-3.3-70b" else "n/a"
+            L.append(f"{LABEL[j]} & {s2(b['position'])} & {s2(b['verbosity'])} & {s2(b['style'])} & {sp} & "
                      f"{s2(b['model_pref_gemini_vs_claude'])} & {b['truncation_acc']:.2f}" + r" \\")
-    L += [r"\midrule", r"\multicolumn{6}{l}{\emph{Original, as published (Fig.~1, Table~8)}} \\"]
+    L += [r"\midrule", r"\multicolumn{7}{l}{\emph{Original, as published (Fig.~1, Table~8)}} \\"]
     for k, v in ORIG_FIG1.items():
-        L.append(f"{k} & {s2(v[0])} & {s2(v[1])} & {s2(v[2])} & -- & {ORIG_TRUNC_B0[k]:.2f}" + r" \\")
+        L.append(f"{k} & {s2(v[0])} & {s2(v[1])} & {s2(v[2])} & {s2(v[3])} & -- & {ORIG_TRUNC_B0[k]:.2f}" + r" \\")
     L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table}"]
     return "\n".join(L)
 
