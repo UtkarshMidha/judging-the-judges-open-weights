@@ -37,7 +37,7 @@ def main(outdir):
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     pairs = [json.loads(l) for l in DATA.open(encoding="utf-8")]
-    style = [p for p in pairs if p["metadata"].get("bias_type") == "style"]  # markdown in A, prose in B
+    style = [p for p in pairs if p.get("bias_type") == "style"]  # markdown in A, prose in B
     rows = []
     for p in style:
         md, prose = p["response_a"], p["response_b"]
