@@ -1,0 +1,6 @@
+job=43590 label=qwen3.5-27b model=Qwen/Qwen3.5-27B rev=81a287ca484a5e71148f5beb7f367bb5286d70f9 cells=jobs/cells/27b_think_helper.txt start=2026-12-16T22:43:24+01:00
+index, uuid, name
+0, GPU-e694e438-caae-b045-e6c4-c48914cfe76b, NVIDIA H200 NVL
+1, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL
+/var/spool/slurmd/job43590/slurm_script: Zeile 42: jobs/cells/27b_think_helper.txt: Datei oder Verzeichnis nicht gefunden
+done 2026-12-16T22:44:24+01:00

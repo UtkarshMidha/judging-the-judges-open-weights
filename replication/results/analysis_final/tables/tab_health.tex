@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\caption{Run health, all registered cells. Parse failures follow the original rule (scored as tie); truncated = calls that hit \texttt{max\_tokens}.}
+\label{tab:health}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrrr}
+\toprule
+Judge & Mode & Cells & Calls & Errors & Parse-fail rows & Truncated & Out tok/call \\
+\midrule
+Qwen3.5-4B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 29 & 5 & 204 \\
+Qwen3.5-4B & non-think, vendor & 18 & 2,100 & 0 & 14 & 0 & 218 \\
+Qwen3.5-4B & think, vendor & 30 & 8,225 & 0 & 35 & 0 & 2,731 \\
+Qwen3.5-9B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 67 & 14 & 235 \\
+Qwen3.5-9B & non-think, vendor & 18 & 2,100 & 0 & 4 & 0 & 223 \\
+Qwen3.5-9B & think, vendor & 30 & 8,225 & 0 & 22 & 0 & 2,588 \\
+Qwen3.5-27B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 26 & 15 & 228 \\
+Qwen3.5-27B & non-think, vendor & 18 & 2,100 & 0 & 14 & 0 & 230 \\
+Qwen3.5-27B & think, vendor & 30 & 8,225 & 0 & 13 & 0 & 2,260 \\
+Llama-3.3-70B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 4 & 3 & 138 \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}

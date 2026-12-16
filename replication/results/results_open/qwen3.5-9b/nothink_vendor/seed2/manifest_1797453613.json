@@ -1,0 +1,53 @@
+{
+  "args": {
+    "model_name": "qwen3.5-9b",
+    "model_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "base_url": "http://127.0.0.1:23588/v1",
+    "mode": "nothink_vendor",
+    "seed": 2,
+    "strategies": "B0_naive,S5_cot_forcing,S8_combined_budget,S9_normalize,S10_ignore_formatting,S9_S5_normalize_cot",
+    "benchmarks": "custom",
+    "subset": "style",
+    "limit": null,
+    "out": "$WORKDIR/results_open",
+    "cache_dir": "$WORKDIR/cache_open",
+    "concurrency": 256
+  },
+  "judge_params": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "seed": 2,
+    "max_tokens": 8192,
+    "enable_thinking": false
+  },
+  "model_id": "Qwen/Qwen3.5-9B",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "seed": 2,
+  "data_sampling": {
+    "mt_bench": "DataLoader rng=np.random.default_rng(42), n=400",
+    "llmbar": "DataLoader rng=np.random.default_rng(42), n=200",
+    "custom": "all 375"
+  },
+  "instance_counts": {
+    "custom": 100
+  },
+  "code_commit": "787aa2e4487fcaa801334e7369d95943a87ec2b7",
+  "code_dirty": false,
+  "upstream_commit": "6ff578c (sksoumik/judging-the-judges)",
+  "vllm_server_version": "0.34.0",
+  "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:02) [GCC 11.2.0]",
+  "packages": {
+    "openai": "3.71.0",
+    "numpy": "2.5.5"
+  },
+  "host": "gpux3",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "slurm_job_id": "43588",
+  "gpu": "NVIDIA H200 NVL, 143771 MiB, 610.43.02\nNVIDIA H200 NVL, 143771 MiB, 610.43.02",
+  "started_unix": 1797453613.720185,
+  "finished_unix": 1797453643.4883351
+}

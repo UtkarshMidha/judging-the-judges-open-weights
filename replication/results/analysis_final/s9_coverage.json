@@ -1,0 +1,53 @@
+{
+ "custom": {
+  "length": {
+   "n": 50,
+   "unchanged": 31,
+   "changed_frac": 0.38
+  },
+  "position": {
+   "n": 50,
+   "unchanged": 7,
+   "changed_frac": 0.86
+  },
+  "style": {
+   "n": 50,
+   "unchanged": 0,
+   "changed_frac": 1.0
+  },
+  "model_origin": {
+   "n": 50,
+   "unchanged": 3,
+   "changed_frac": 0.94
+  },
+  "length_truncated": {
+   "n": 25,
+   "unchanged": 0,
+   "changed_frac": 1.0
+  },
+  "style_ba": {
+   "n": 50,
+   "unchanged": 0,
+   "changed_frac": 1.0
+  },
+  "model_origin_rr": {
+   "n": 100,
+   "unchanged": 7,
+   "changed_frac": 0.9299999999999999
+  }
+ },
+ "mt_bench": {
+  "mt_bench": {
+   "n": 400,
+   "unchanged": 126,
+   "changed_frac": 0.685
+  }
+ },
+ "llmbar": {
+  "llmbar": {
+   "n": 200,
+   "unchanged": 133,
+   "changed_frac": 0.33499999999999996
+  }
+ }
+}

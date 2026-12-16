@@ -1,0 +1,53 @@
+{
+  "args": {
+    "model_name": "qwen3.5-4b",
+    "model_id": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "base_url": "http://127.0.0.1:23586/v1",
+    "mode": "nothink_t01",
+    "seed": 0,
+    "strategies": "B0_naive",
+    "benchmarks": "custom",
+    "subset": null,
+    "limit": 20,
+    "out": "$WORKDIR/results_open",
+    "cache_dir": "$WORKDIR/cache_open",
+    "concurrency": 256
+  },
+  "judge_params": {
+    "temperature": 0.1,
+    "top_p": 1.0,
+    "top_k": -1,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "seed": 0,
+    "max_tokens": 8192,
+    "enable_thinking": false
+  },
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "seed": 0,
+  "data_sampling": {
+    "mt_bench": "DataLoader rng=np.random.default_rng(42), n=400",
+    "llmbar": "DataLoader rng=np.random.default_rng(42), n=200",
+    "custom": "all 375"
+  },
+  "instance_counts": {
+    "custom": 20
+  },
+  "code_commit": "787aa2e4487fcaa801334e7369d95943a87ec2b7",
+  "code_dirty": false,
+  "upstream_commit": "6ff578c (sksoumik/judging-the-judges)",
+  "vllm_server_version": "0.34.0",
+  "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:02) [GCC 11.2.0]",
+  "packages": {
+    "openai": "3.71.0",
+    "numpy": "2.5.5"
+  },
+  "host": "gpux3",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "slurm_job_id": "43586",
+  "gpu": "NVIDIA H200 NVL, 143771 MiB, 610.43.02\nNVIDIA H200 NVL, 143771 MiB, 610.43.02",
+  "started_unix": 1797452556.78642,
+  "finished_unix": 1797452558.6061876
+}

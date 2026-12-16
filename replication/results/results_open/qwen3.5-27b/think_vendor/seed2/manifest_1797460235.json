@@ -1,0 +1,53 @@
+{
+  "args": {
+    "model_name": "qwen3.5-27b",
+    "model_id": "Qwen/Qwen3.5-27B",
+    "revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+    "base_url": "http://127.0.0.1:9/v1",
+    "mode": "think_vendor",
+    "seed": 2,
+    "strategies": "B0_naive,S5_cot_forcing,S8_combined_budget,S9_normalize,S10_ignore_formatting,S9_S5_normalize_cot",
+    "benchmarks": "custom",
+    "subset": "style",
+    "limit": null,
+    "out": "$WORKDIR/results_open",
+    "cache_dir": "$WORKDIR/cache_open",
+    "concurrency": 16
+  },
+  "judge_params": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "seed": 2,
+    "max_tokens": 32768,
+    "enable_thinking": true
+  },
+  "model_id": "Qwen/Qwen3.5-27B",
+  "model_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+  "seed": 2,
+  "data_sampling": {
+    "mt_bench": "DataLoader rng=np.random.default_rng(42), n=400",
+    "llmbar": "DataLoader rng=np.random.default_rng(42), n=200",
+    "custom": "all 375"
+  },
+  "instance_counts": {
+    "custom": 100
+  },
+  "code_commit": "0cf6a0fb3d9672500f4814446f4573bb607307ad",
+  "code_dirty": false,
+  "upstream_commit": "6ff578c (sksoumik/judging-the-judges)",
+  "vllm_server_version": "ERR <urlopen error [Errno 111] Connection refused>",
+  "python": "3.13.2 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:02) [GCC 11.2.0]",
+  "packages": {
+    "openai": "3.71.0",
+    "numpy": "2.5.5"
+  },
+  "host": "login",
+  "platform": "Linux-6.12.121+deb13-amd64-x86_64-with-glibc2.41",
+  "slurm_job_id": null,
+  "gpu": "",
+  "started_unix": 1797460235.885967,
+  "finished_unix": 1797460237.170058
+}

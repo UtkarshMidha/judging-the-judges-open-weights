@@ -1,0 +1,24 @@
+job=43594 bench=custom,llmbar tp=2 label=llama-3.3-70b model=meta-llama/Llama-3.3-70B-Instruct rev=6f6073b423013f6a7d4d9f39144961bfbfbc386b port=23594 start=2026-12-16T23:05:24+01:00
+index, uuid, name, memory.total [MiB], driver_version
+0, GPU-e694e438-caae-b045-e6c4-c48914cfe76b, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+1, GPU-9d4c724c-0f35-d6ab-50a6-589a6e0a7f69, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+2, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+{"version":"0.34.0"}
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__custom__limit20: n=20 errors=0 parse_fail_rows=0 4s
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 57s
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__custom: n=375 errors=0 parse_fail_rows=0 33s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__custom: n=375 errors=0 parse_fail_rows=0 70s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 82s
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=0 125s
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 53s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 60s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=0 75s
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 14s
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__llmbar: n=200 errors=0 parse_fail_rows=0 12s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__llmbar: n=200 errors=0 parse_fail_rows=0 18s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 23s
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=0 40s
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 7s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 13s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 13s
+done 2026-12-16T23:23:47+01:00

@@ -1,0 +1,6 @@
+job=43586 label=qwen3.5-4b model=Qwen/Qwen3.5-4B rev=851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a port=23586 start=2026-12-16T21:19:23+01:00
+index, name, memory.total [MiB], driver_version
+0, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+1, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+{"version":"0.34.0"}
+[qwen3.5-4b/nothink_t01/seed0] B0_naive__custom__limit20: n=20 errors=0 parse_fail_rows=0 2s

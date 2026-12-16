@@ -1,0 +1,34 @@
+job=43595 bench=mt_bench tp=2 label=llama-3.3-70b model=meta-llama/Llama-3.3-70B-Instruct rev=6f6073b423013f6a7d4d9f39144961bfbfbc386b port=23595 start=2026-12-16T23:20:51+01:00
+index, uuid, name, memory.total [MiB], driver_version
+0, GPU-6b1f2515-1e1a-d246-3086-f3ea3a2612cc, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+1, GPU-5b8284af-e2ec-0213-0bdc-de17bedb684d, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+2, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL, 143771 MiB, 610.43.02
+{"version":"0.34.0"}
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__custom__limit20: n=20 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=1 212s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__mt_bench: n=400 errors=0 parse_fail_rows=1 40s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__mt_bench: n=400 errors=0 parse_fail_rows=0 42s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=0 55s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Extract the name of the book, the author, the main character, and the year of publication for each text in the specified format",
+  "scores_a": {"accuracy": 5, "relevance": 
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=1 89s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=1 25s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=0 49s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=0 39s
+done 2026-12-16T23:31:26+01:00

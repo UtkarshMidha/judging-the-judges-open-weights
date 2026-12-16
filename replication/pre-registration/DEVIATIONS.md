@@ -31,3 +31,21 @@ Each entry says when it was logged and whether it changes any pre-registered ana
 - The thinking and vendor modes are Qwen-specific and do not apply, so H2 is Qwen-only, as registered.
 - The client still sends `chat_template_kwargs.enable_thinking=false`. Llama's template ignores the unknown variable, so the prompt text is unchanged. The value is recorded in the params for completeness.
 - Llama's default chat template adds a knowledge-cutoff/date header to the system turn. The template was used as shipped.
+
+## 2026-12-16 (night): parallelization, cache-only rebuild, final analysis (no analysis change)
+
+- **Helper jobs.** To use idle GPUs, three extra Qwen3.5-27B jobs ran the `think_vendor` seed-0 full-benchmark cells (43591 LLMBar, 43592 MT-Bench, 43593 custom), each on 1 GPU. They ran alongside the main job 43589, which also reached those cells.
+- **Llama split.** Llama-3.3-70B ran as two 2-GPU jobs: 43594 (custom + LLMBar) and 43595 (MT-Bench).
+- **Same protocol.** All of these jobs used identical requests, parameters and code commit.
+- **Cache-only rebuild.** A request answered by two jobs could have two responses; the cache keeps the last one written.
+  - Every one of the 258 cells was therefore rebuilt against a closed port (`jobs/rebuild_from_cache.sh`, Llama via the same command).
+  - Result: 258/258 cells, 0 error rows, so there were no cache misses.
+  - Each reported row equals the single cached response for its request.
+  - Rebuild manifests record `vllm_server_version: ERR …` because no server was running. The original run manifests remain alongside them.
+- **Final analysis.** `analysis_open/analyze.py` was run on the rebuilt results, writing to `analysis_final/`; figures and tables were generated from its `numbers.json`.
+- **Linear mixed model failure.** The original-style linear mixed model failed for Qwen3.5-9B on LLMBar (singular matrix). The logistic GEE, the registered model, is unaffected.
+- **Added descriptive check (not registered; reported as such).** `analysis_open/s9_coverage.py` counts the instances where S9 leaves the input unchanged, i.e. the S9 request key equals the B0 key:
+  - MT-Bench: 31.5%.
+  - LLMBar: 66.5%.
+  - STYLE and STYLE_BA: 0%, so H1 is unaffected.
+  - Reported as a limitation of H1-acc.

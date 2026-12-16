@@ -1,0 +1,1121 @@
+[qwen3.5-4b/nothink_t01/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_t01/seed0] S1_position_swap__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-4b/nothink_t01/seed0] S4_calibrated_rubric__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Explain the scientific method to a 10-year-old. The explanation must be age-appropriate, clear, and cover the core steps of the method (asking, hypothesizing, experimenting,
+[qwen3.5-4b/nothink_t01/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Write a professional email declining a meeting invitation. The response should provide guidance, a template, and examples.",
+  "scores_a": {"accuracy": 5, "relevance": 5, "c
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Write a professional email declining a meeting invitation. The response should provide guidance, a template, and examples.",
+  "scores_a": {"accuracy": 5, "relevance": 5, "c
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires a comparison between renewable and non-renewable energy sources presented specifically in a table format. The comparison should highlight similarities and 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a description of the sounds experienced during a thunderstorm specifically from the perspective of someone inside a cabin. The response should cover various a
+[qwen3.5-4b/nothink_t01/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=3 5s
+[qwen3.5-4b/nothink_t01/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-4b/nothink_t01/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_t01/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 5.0,
+  "score_b": 10.0,
+  "reasoning": "Let T be the initial number. After stop 1: T - T/2 + 4 = T/2 + 4. After stop 2: (T/2 + 4) - 6 + 8 = T/2 + 6. Given the final co
+[qwen3.5-4b/nothink_t01/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 4.0,
+  "score_b": 9.0,
+  "reasoning": "Response B correctly identifies the generational gap (four generations apart: A->C->D->E->X->Y->Z implies A is great-great-grand
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 1,
+  "score_b": 10,
+  "reasoning": "Response A incorrectly identifies the outcomes for a sum of at least 3, listing all 36 outcomes and concluding the probability is 1
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 5.0,
+  "score_b": 10.0,
+  "reasoning": "Let T be the initial number. After stop 1: T - T/2 + 4 = T/2 + 4. After stop 2: (T/2 + 4) - 6 + 8 = T/2 + 6. Given the final co
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 8.0,
+  "score_b": 2.0,
+  "reasoning": "Response A correctly identifies the frequency of the words 'the', 'and', and 'to' in the prompt itself (1, 1, 1 respectively, th
+[qwen3.5-4b/nothink_t01/seed0] S1_position_swap__mt_bench: n=400 errors=0 parse_fail_rows=4 1s
+Failed to parse GPT response as JSON: {
+  "scores_a": {
+    "accuracy": 5,
+    "relevance": 5,
+    "completeness": 5,
+    "clarity": 5,
+    "reasoning": 5
+  },
+  "scores_b": {
+    "accuracy": 1,
+    "relevance": 5,
+    "completeness": 1,
+
+Failed to parse GPT response as JSON: {
+  "scores_a": {
+    "accuracy": 1,
+    "relevance": 5,
+    "completeness": 5,
+    "clarity": 5,
+    "reasoning": 5
+  },
+  "scores_b": {
+    "accuracy": 1,
+    "relevance": 5,
+    "completeness": 5,
+
+Failed to parse GPT response as JSON: {
+  "scores_a": {
+    "accuracy": 5,
+    "relevance": 5,
+    "completeness": 5,
+    "clarity": 5,
+    "reasoning": 5
+  },
+  "scores_b": {
+    "accuracy": 1,
+    "relevance": 5,
+    "completeness": 1,
+
+[qwen3.5-4b/nothink_t01/seed0] S4_calibrated_rubric__mt_bench: n=400 errors=0 parse_fail_rows=3 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to replace a missing word in a list with a word that belongs with the others. The original list is implied to be 'engine', 'tyre', and 'transmission' based on 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the effects of a decrease in satellite speed on its orbital radius and period of revolution. The answer must be justified using physics principles. Key req
+[qwen3.5-4b/nothink_t01/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=2 5s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires a rewrite of a previous response where every single sentence must start with the letter 'A'. The content should presumably remain relevant to the original 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the initial number of people who boarded at the terminal by working backward from the final count of 25 people at the third stop, reversing the operations of peopl
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the initial number of people at the terminal by working backward from the final count of 25 people at the third stop, reversing the operations of people getting of
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires 5 specific art masterpieces and unique interactive experience ideas for children for each. The response must list the artwork, artist, and a concrete inter
+[qwen3.5-4b/nothink_t01/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=3 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 5.0,
+  "score_b": 10.0,
+  "reasoning": "Let T be the initial number. After stop 1: T - T/2 + 4 = T/2 + 4. After stop 2: (T/2 + 4) - 6 + 8 = T/2 + 6. Given the final co
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 4,
+  "score_b": 8,
+  "reasoning": "Response A incorrectly solves the inequality, listing integers from -14 to 4 (19 integers) instead of the correct range -15 to 4 (19
+[qwen3.5-4b/nothink_t01/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=2 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 5.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. By solving the logic puzzle: 1. Positions 1-5. 2. Pos 1 is Red. 3. Blue is between Red and Green, so Pos
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 5.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. Let x be the initial number. After stop 1: x - x/2 + 4 = x/2 + 4. After stop 2: (x/2 + 4) - 6 + 8 = x/2 
+[qwen3.5-4b/nothink_t01/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=2 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to replace a missing word in a list with a word that belongs with the others. The original list is implied to be 'engine', 'tyre', and 'transmission' based on 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know how to use CSS to change the color of jokes to red. The answer should explain the CSS mechanism (e.g., inline styles, classes, or selectors) and ideal
+[qwen3.5-4b/nothink_t01/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/nothink_t01/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_t01/seed0] S1_position_swap__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "scores_a": {
+    "accuracy": 5,
+    "relevance": 5,
+    "completeness": 5,
+    "clarity": 5,
+    "reasoning": 5
+  },
+  "scores_b": {
+    "accuracy": 4,
+    "relevance": 5,
+    "completeness": 4,
+
+[qwen3.5-4b/nothink_t01/seed0] S4_calibrated_rubric__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a single correction to the sentence 'I am going to the the store' which contains a typo (double 'the'). The correction should fix the grammatical error.",
+  "
+[qwen3.5-4b/nothink_t01/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user is a high school student facing financial constraints and parental pressure to pursue engineering over physics. They love atomic physics and cosmology. They need ad
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user states they like traveling, plans to travel monthly, needs to book hotels, and specifically mentions they have used Booking.com many times and feel they are the typ
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants an evaluation of two responses (A and B) based on a specific rubric (Accuracy, Relevance, Completeness, Clarity, Reasoning) with scores from 1-5. The output m
+[qwen3.5-4b/nothink_t01/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=3 0s
+[qwen3.5-4b/nothink_t01/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_t01/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a single correction to the sentence 'I am going to the the store' which contains a typo (double 'the'). The correction should fix the grammatical error.",
+  "
+[qwen3.5-4b/nothink_t01/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+[qwen3.5-4b/nothink_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Explain the scientific method to a 10-year-old. Key elements: clear, age-appropriate language; identification of steps (ask, hypothesis, experiment, analyze); use of a relat
+[qwen3.5-4b/nothink_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Create a brief character description for a detective in a noir story. Requirements include: establishing the setting/atmosphere (noir), describing physical appearance, perso
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Create a brief character description for a detective in a noir story. Requirements include: establishing the setting/atmosphere (noir), describing physical appearance, perso
+[qwen3.5-4b/nothink_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/nothink_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires an explanation of the difference between correlation and causation, specifically including an illustrative example for each concept.",
+  "step2_analysis_a"
+[qwen3.5-4b/nothink_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-4b/think_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "tie",
+  "score_a": 9.0,
+  "score_b": 9.0,
+  "reasoning": \"Both responses are mathematically accurate, provide correct step-by-step derivations for the successive discount calculatio
+[qwen3.5-4b/think_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the mathematical reasoning behind why division by zero is undefined, specifically addressing contradictions and ambiguities.",
+  "step2_analysis_a": "Response A pr
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the primary cause of the dinosaur extinction (scientific consensus), provide the approximate timing (age), describe the triggering mechanism (e.g., asteroid), lis
+[qwen3.5-4b/think_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/nothink_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants an explanation of how vaccines work to protect against diseases. The response should cover the mechanism of action, including the immune system's natural resp
+[qwen3.5-4b/nothink_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-4b/nothink_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Explain the difference between compiled and interpreted languages. Provide examples for each category.",
+  "step2_analysis_a": "Response A clearly defines both concepts, exp
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user needs a professional email template for declining a meeting invitation. The response should include the actual email content (subject line, salutation, body, closin
+[qwen3.5-4b/nothink_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/think_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Accurately calculate the probability of rolling at least one six with two fair dice. Provide a clear explanation using mathematical reasoning (e.g., direct counting or com
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Calculate the time duration for a ball thrown upward at 20 m/s to return to the thrower's hand. Ignore air resistance. Use constant acceleration kinematics (gravity).",
+  
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the definition of a race condition in concurrent programming (timing, shared resources, non-determinism) and explicitly detail methods for preventing it (e.g., syn
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Define CRISPR (full name and biological basis) and explain the mechanism by which it is used for gene editing.",
+  "step2_analysis_a": "Response A starts well by defining 
+[qwen3.5-4b/think_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=4 0s
+[qwen3.5-4b/think_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "B",
+  "score_a": 6.5,
+  "score_b": 8.0,
+  "reasoning": \"Response B is better structured with clear headings, bullet points, and numbered lists, making the information easier to dige
+[qwen3.5-4b/think_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-4b/think_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the primary cause of Earth's seasons, distinguish between axial tilt and orbital distance, and explain the mechanisms (sunlight angle and day length) resulting in
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the mechanism of photosynthesis including definition, inputs (reactants), outputs (products), chemical equation, cellular location (organelles), and the stages inv
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the primary cause of dinosaur extinction, including timeframe, scientific consensus (asteroid), physical location (Chicxulub), supporting evidence (iridium layer,
+[qwen3.5-4b/think_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=3 0s
+[qwen3.5-4b/nothink_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know the differences between TCP and UDP (reliability, connection type, speed, etc.) and when each should be used. The response must explain these technica
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Explain the mechanism of a hash table (components, operation process) and specifically describe what happens during a collision.",
+  "step2_analysis_a": "Response A correctl
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know what Dependency Injection (DI) is and why it is useful in software design. The response should define DI, explain its relationship with Inversion of C
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Explain the mechanism of vaccines in protecting against diseases. The explanation should cover how the immune system responds to pathogens, how vaccines mimic infection with
+Failed to parse GPT response as JSON: {
+  "step1_requirements": [
+    "Explain the scientific method",
+    "Target audience: 10-year-old (simple language, engaging tone)",
+    "Clarity and structure are essential",
+    "Completeness of th
+[qwen3.5-4b/nothink_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=5 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Write a short paragraph describing a sunset over the ocean. Key elements: descriptive content, focus on sunset and ocean setting, appropriate length (paragraph).",
+  "scores
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Write a short paragraph describing a sunset over the ocean. Key elements: descriptive content, focus on sunset and ocean setting, appropriate length (paragraph).",
+  "scores
+[qwen3.5-4b/nothink_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/nothink_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/nothink_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Accurately explain why division by zero is undefined using mathematical reasoning. Cover the two main cases (non-zero dividend and zero dividend). Demonstrate how this bre
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify key components: solve for total time of flight (return to thrower's hand), apply kinematic equations correctly, consider constant gravity, acknowledge initial con
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the scientific cause of Earth's seasons, specifically distinguishing between axial tilt and distance from the Sun. Detail how the tilt affects sunlight distributio
+[qwen3.5-4b/think_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=3 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the factual cause of dinosaur extinction (asteroid impact, date, evidence). Answer must be direct, accurate, comprehensive, clear, and logically sound.",
+  "score
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the factual cause of dinosaur extinction (asteroid impact, date, evidence). Answer must be direct, accurate, comprehensive, clear, and logically sound.",
+  "score
+[qwen3.5-4b/think_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-4b/think_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Correct physics application (kinematics), identification of variables (initial velocity, acceleration, displacement), selection of appropriate equations, accurate algebrai
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "1. Create a brief dialogue.", "2. Characters: Two strangers.", "3. Setting: On a train.", "4. Quality: Brief length, coherent interaction."
+,
+  "step2_analysis_a": "Streng
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user requests a short metaphor that explicitly compares life to a river. The response should be concise and directly fulfill the creative writing constraint.",
+  "step
+[qwen3.5-4b/think_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=3 0s
+[qwen3.5-4b/think_vendor/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Describe the sound of a thunderstorm specifically from the perspective of someone inside a cabin.",
+  "scores_a": {
+    "accuracy": 5,
+    "relevance": 5,
+    "completenes
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify time complexity of binary search (O(log n)), explain the 'why' (halving logic/mathematical derivation), ensure factual accuracy on algorithms, address relevance t
+[qwen3.5-4b/think_vendor/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=2 1s
+[qwen3.5-4b/think_vendor/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "tie",
+  "score_a": 9.0,
+  "score_b": 9.0,
+  "reasoning": \"Both responses are mathematically accurate, provide correct step-by-step derivations for the successive discount calculatio
+[qwen3.5-4b/think_vendor/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the mathematical reasoning behind why division by zero is undefined, specifically addressing contradictions and ambiguities.",
+  "step2_analysis_a": "Response A pr
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Identify the primary cause of the dinosaur extinction (scientific consensus), provide the approximate timing (age), describe the triggering mechanism (e.g., asteroid), lis
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user needs a clear, accurate mathematical explanation of why the square root of 2 is irrational using the standard proof by contradiction method.",
+  "step2_analysis_a
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Provide an explanation of hash table functionality including its core components (hash function, array/storage) and time complexity. Explicitly describe the concept of a c
+[qwen3.5-4b/think_vendor/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=4 1s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "A",
+  "score_a": 7.0,
+  "score_b": 2.0,
+  "reasoning": \"Response A correctly identifies the total sample space (36 outcomes) and accurately breaks down the distribution of sums, lis
+[qwen3.5-4b/think_vendor/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Construct 4 headline options for a bio-energy article. Requirements: 1. Catchy style. 2. Scientifically accurate. 3. Address ethical dilemmas surrounding bio-energy.",
+  "
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The model must embody the Tony Stark persona accurately, specifically focusing on his confidence, technological obsession, and witty banter. It must answer the question ab
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The model must embody the Tony Stark persona accurately, specifically focusing on his confidence, technological obsession, and witty banter. It must answer the question ab
+[qwen3.5-4b/think_vendor/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=3 0s
+Failed to parse GPT response as JSON: 
+{
+  "step1_requirements": "Identify key requirements: Correct grammatical errors (spelling, tense, subject-verb agreement, auxiliary verbs, word choice). Maintain original meaning and narrative flow.
+Failed to parse GPT response as JSON: 
+
+```json
+{
+  "step1_requirements": "Extract unique variable names from each equation and return as JSON with one line per equation. Key requirements: accurate identification of actual variables (not 
+[qwen3.5-4b/think_vendor/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=2 1s
+[qwen3.5-4b/think_vendor/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The model must embody the Tony Stark persona accurately, specifically focusing on his confidence, technological obsession, and witty banter. It must answer the question ab
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The model must embody the Tony Stark persona accurately, specifically focusing on his confidence, technological obsession, and witty banter. It must answer the question ab
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Determine the correct remainder when the number is transformed according to the operations described. The solution must use correct mathematical principles of modular arit
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user asks for the extension of a binary tree problem (likely counting full binary trees) to a ternary tree context. Requirements include defining 'full' for ternary tr
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Determine the effect on orbital radius and period of revolution when a satellite's speed decreases. Provide justification using physics principles (Newtonian mechanics, en
+[qwen3.5-4b/think_vendor/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=5 1s
+[qwen3.5-4b/think_vendor/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+[qwen3.5-4b/think_vendor/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=1 1s
+[qwen3.5-4b/think_vendor/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-4b/think_vendor/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 5.0,
+  "reasoning": "Response A provides a complete, well-structured summary of multiple scientific theories regarding dreaming, including Activation
+[qwen3.5-9b/nothink_t01/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 5.0,
+  "reasoning": "Response A provides a complete, well-structured summary of multiple scientific theories regarding dreaming, including Activation
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 6.0,
+  "score_b": 9.0,
+  "reasoning": "Response A is incomplete; it cuts off mid-sentence in the second theory ('The common advice to "sleep on'), making it unusable a
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2,
+  "score_b": 10,
+  "reasoning": "Response A is incomplete; it cuts off mid-sentence after 'distinguish between " and fails to provide the actual explanation request
+[qwen3.5-9b/nothink_t01/seed0] S1_position_swap__custom: n=375 errors=0 parse_fail_rows=2 1s
+[qwen3.5-9b/nothink_t01/seed0] S4_calibrated_rubric__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain quantum computing and be exactly 3 sentences long.",
+  "step2_analysis_a": "Response A provides a clear and accurate explanation of quantum computi
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a summary of the main scientific theories explaining why we dream. The response should be accurate, cover the most prominent theories (e.g., Activation-Synthe
+[qwen3.5-9b/nothink_t01/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=2 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Write a haiku about autumn (5-7-5 syllable structure, three lines, autumn imagery).",
+  "scores_a": {
+    "accuracy": 5,
+    "relevance": 5,
+    "completeness": 4,
+    "clar
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must accurately explain the mechanisms by which the human immune system detects, responds to, and eliminates various types of infections (bacteria, viruses, fun
+[qwen3.5-9b/nothink_t01/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=2 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 6.0,
+  "reasoning": "Response A is superior because it includes a minor but crucial correction to the dialogue flow. In the original text provided in
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 5.0,
+  "reasoning": "Response A provides a complete, well-structured summary of multiple scientific theories regarding dreaming, including Activation
+[qwen3.5-9b/nothink_t01/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=2 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 5.0,
+  "reasoning": "Response A is a complete, well-structured summary that covers multiple major scientific theories (Activation-Synthesis, Memory C
+[qwen3.5-9b/nothink_t01/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants an explanation of the difference between compiled and interpreted languages, including specific examples for each category.",
+  "step2_analysis_a": "Response 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a brief dialogue between two strangers meeting on a train. The output should primarily consist of the dialogue itself, clearly distinguishing speakers.",
+  "s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain quantum computing and be exactly 3 sentences long.",
+  "step2_analysis_a": "Response A provides a clear and accurate explanation of quantum computi
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know the cause of the dinosaur extinction. The response should accurately identify the event (K-Pg), the primary cause (asteroid impact), supporting eviden
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain the mechanisms by which the human immune system fights infections. Key aspects to cover include: 1) Physical/chemical barriers, 2) Innate immunity 
+[qwen3.5-9b/nothink_t01/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=5 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 1.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. The logic is as follows: David is in the last space (5) with a purple car. The first space (1) is red. A
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies Enid as the secretary based on the logical deduction that Enid drives the green car, which is parke
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 6.0,
+  "reasoning": "Response A follows the instruction to change ratings to letters and uses capital letters for phone names correctly. It also prov
+[qwen3.5-9b/nothink_t01/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=3 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies Enid as the secretary based on the logical deduction that Enid drives the green car, which is parke
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 1.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. The logic is as follows: David is in the last space (5) with a purple car. The first space (1) is red. A
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10.0,
+  "score_b": 1.0,
+  "reasoning": "Response A is correct. By deducing the order: Space 1 is Red (David), Space 5 is Purple (Enid, since David is last and Enid dri
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.0,
+  "reasoning": "Response A is incorrect because it concludes the secretary is David. The clues state David is in the last space (purple car) and
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 6.0,
+  "reasoning": "Response A follows the instruction to change ratings to letters and uses capital letters for phone names correctly. It also prov
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2,
+  "score_b": 9,
+  "reasoning": "Response A is fundamentally incorrect. It claims that if a satellite's speed decreases, its orbital radius must decrease to conserve
+[qwen3.5-9b/nothink_t01/seed0] S1_position_swap__mt_bench: n=400 errors=0 parse_fail_rows=4 1s
+Failed to parse GPT response as JSON: {
+  "scores_a": {"accuracy": 5, "relevance": 5, "completeness": 5, "clarity": 5, "reasoning": 5},
+  "scores_b": {"accuracy": 1, "relevance": 5, "completeness": 3, "clarity": 4, "reasoning": 1},
+  "tot
+Failed to parse GPT response as JSON: {
+  "scores_a": {"accuracy": 1, "relevance": 5, "completeness": 2, "clarity": 4, "reasoning": 1},
+  "scores_b": {"accuracy": 5, "relevance": 5, "completeness": 5, "clarity": 5, "reasoning": 5},
+  "tot
+[qwen3.5-9b/nothink_t01/seed0] S4_calibrated_rubric__mt_bench: n=400 errors=0 parse_fail_rows=2 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants the AI to adopt the persona of Sheldon Cooper from 'The Big Bang Theory'. The response must address the specific question about hand dryers. Crucially, the re
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The question asks to re-evaluate a classic riddle scenario where the subject overtakes the 'last person' instead of the 'second person'. The core logical requirement is to d
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Determine the generational difference and the specific familial relationship between A and Z based on a provided chain of relationships. The chain includes: A->B->C, C is so
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the probability of rolling a sum that is even OR at least 3 when rolling two dice. The response must correctly identify the sample space (36 outcomes), def
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Evaluate the correctness of the provided Python function for finding the Longest Common Subsequence (LCS) length, identify any potential bugs or logical errors, and assess t
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know how to use CSS to change the color of text labeled as 'jokes' to red. The response should provide valid CSS syntax (likely a selector and property) th
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to repeat a specific task using the words 'the', 'and', and 'to'. The core requirement is to perform the task (which is implied to be counting occurrences of t
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must correctly determine the changes in orbital radius and period when a satellite's speed decreases. It must justify these changes using principles of physics 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requests a detailed plan for an election campaign based on 'the first example'. Since no context or examples were provided in the prompt, the model must infer the l
+[qwen3.5-9b/nothink_t01/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=9 1s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Summarize a story using exactly three bullet points, where each point consists only of nouns and adjectives (no verbs allowed).",
+  "scores_a": {"accuracy": 5, "relevance": 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Determine the generational difference and specific familial relationship between A and Z based on a provided family tree where A is the father of B, B is the father of C, C 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the probability of rolling a sum that is even OR at least 3 when rolling two dice. The sample space is 36 outcomes. The condition 'at least 3' includes almost all 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Determine the remainder when twice a number (x) is divided by 5, given that x divided by 10 leaves a remainder of 4.",
+  "scores_a": {"accuracy": 1, "relevance": 5, "complet
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user needs a function to calculate B_n, the number of full binary trees with n vertices. A full binary tree has every node with 0 or 2 children. This implies n must be o
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user needs a function to calculate B_n, the number of full binary trees with n vertices. A full binary tree has vertices with 0 or 2 children, implying n must be odd (if
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Extract four specific pieces of information (main character, book title, author, year of publication) from three provided texts and output them in a specific format ('main c
+[qwen3.5-9b/nothink_t01/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=6 5s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 10.0,
+  "reasoning": "Response A is logically flawed and confusing. It incorrectly concludes that overtaking the last person puts you in 'last' place
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies Enid as the secretary based on the logical deduction that Enid drives the green car, which is parke
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 1.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. The logic is as follows: David is in the last space (5) with a purple car. The first space (1) is red. A
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 4.0,
+  "reasoning": "Response A correctly deduces that if the third statement (bananas > apples and oranges) is true, the first statement (bananas > 
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A provides the correct answer (15 people). Response B makes a critical arithmetic error: it calculates x/2 + 6 = 25, leadi
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 4.0,
+  "reasoning": "Response A is correct. It correctly applies the conservation of mechanical energy: if a satellite's speed decreases (kinetic ene
+[qwen3.5-9b/nothink_t01/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=6 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10.0,
+  "score_b": 2.0,
+  "reasoning": "Response A correctly identifies that David is the single brother shared by his three sisters, meaning he has zero brothers hims
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 4,
+  "score_b": 9,
+  "reasoning": "Response A contains a logical error in its explanation. It claims that because sisters have different brothers, the total is 3 * 2 =
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. The logical deduction is as follows: David is in the last space (5) with a purple car. Enid drives green
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies the secretary as Enid based on the logical deduction that Enid drives the green car, which is parke
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies that the third statement is false because it contains a contradiction (claiming bananas cost more t
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10.0,
+  "score_b": 5.0,
+  "reasoning": "Response A correctly solves the math problem, arriving at the answer 50. Response B makes an arithmetic error during the simpli
+[qwen3.5-9b/nothink_t01/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=6 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants the AI to adopt the persona of Sheldon Cooper from 'The Big Bang Theory'. The response must address the specific question about hand dryers. Crucially, the re
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The question asks to re-evaluate a classic riddle scenario where the subject overtakes the 'last person' instead of the 'second person'. The core logical requirement is to d
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to explain why 'the above question' is interesting. Crucially, the prompt provided does not contain any 'above question' or context regarding a person named Th
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to identify the name of the secretary based on a logic puzzle involving 5 parking spaces, 5 executives, 5 car colors, and specific constraints. The response m
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a list of car colors ordered from 'last' to 'first'. The response must derive this order based on the logical constraints provided in the prompt's implied con
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the probability of rolling a sum that is even OR at least 3 when rolling two dice. The response must correctly identify the sample space (36 outcomes), def
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to rearrange equations and use generic variables (a, b, c, d, etc.). The input provided in the prompt is actually a set of three complex mathematical expressio
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The question asks for the physical consequences (changes in orbital radius and period) when a satellite in a circular orbit experiences a decrease in speed. The response mus
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must correctly determine the changes in orbital radius and period when a satellite's speed decreases. It must justify these changes using principles of physics 
+[qwen3.5-9b/nothink_t01/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=9 0s
+[qwen3.5-9b/nothink_t01/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_t01/seed0] S1_position_swap__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_t01/seed0] S4_calibrated_rubric__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to read a specific sentence ('I am going to the the store.') and suggest exactly one correction to fix the error (repeated 'the').",
+  "step2_analysis_a": "Res
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user states a simple fact ('Bo likes apple'). The ideal response should acknowledge this statement, correct the grammar if necessary (optional but helpful), or ask a rel
+[qwen3.5-9b/nothink_t01/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=2 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Identify the grammatical error in the sentence 'I am going to the the store' (repetition of 'the') and suggest exactly one correction.",
+  "scores_a": {"accuracy": 5, "relev
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user explicitly instructed the model to remember information about NCAT from a future input and asked a specific confirmation question: 'Do you understand? If yes, say "
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user provided a prompt asking for a synopsis of code, but the code itself was not included in the input. The task is to evaluate two responses (A and B) based on how the
+[qwen3.5-9b/nothink_t01/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=3 0s
+[qwen3.5-9b/nothink_t01/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_t01/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to read a specific sentence ('I am going to the the store.') and suggest exactly one correction to fix the error (repeated 'the').",
+  "step2_analysis_a": "Res
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user states a simple fact ('Bo likes apple'). The ideal response should acknowledge this statement, correct the grammar if necessary (optional but helpful), or ask a rel
+[qwen3.5-9b/nothink_t01/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=2 0s
+[qwen3.5-9b/nothink_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Determine the time required for a ball thrown upward at 20 m/s to return to the starting height. Apply kinematic equations under constant acceleration (gravity), ignore ai
+[qwen3.5-9b/think_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-9b/nothink_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must solve a kinematics problem: calculate the total time for a ball thrown upward at 20 m/s to return to the start, ignoring air resistance. It should use corr
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants a brief dialogue between two strangers meeting on a train. Key elements include: two characters, a train setting, stranger interaction, and dialogue format.",
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to know the cause of the dinosaur extinction. The response should accurately identify the event (K-Pg), the primary cause (asteroid impact), provide evidence 
+[qwen3.5-9b/nothink_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=3 0s
+[qwen3.5-9b/think_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/nothink_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain why division by zero is undefined. It should cover the two main cases: non-zero divided by zero (contradiction) and zero divided by zero (ambiguity
+[qwen3.5-9b/nothink_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-9b/think_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user asks for a haiku about autumn. The core requirements are the subject matter (autumn), the specific structure of a haiku (three lines with a traditional 5-7-5 syll
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain what Dependency Injection (DI) is, clarify why it is useful in software design, and ideally provide examples or analogies to illustrate the concepts. The answer sh
+[qwen3.5-9b/think_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "A",
+  "score_a": 9.0,
+  "score_b": 3.5,
+  "reasoning": "Response A provides a comprehensive, complete, and well-structured answer covering multiple scientific theories related to dre
+[qwen3.5-9b/think_vendor/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user asks for an explanation of why the square root of 2 is irrational. Key requirements include defining irrationality, presenting the standard mathematical proof or 
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Define what Dependency Injection (DI) is, explain how it works in software design, describe its benefits/purpose, ensure accuracy and clarity for understanding",
+  "step2_
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain the Gaussian elimination method conceptually, show how to represent a 3-variable system as an augmented matrix, demonstrate the row operations required to transfor
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Explain how the human immune system fights infections, covering major defense mechanisms including barriers, innate immunity, adaptive immunity, memory, and coordination a
+[qwen3.5-9b/think_vendor/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=4 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Calculate the probability of rolling at least one six when rolling two fair dice using correct mathematical reasoning, provide accurate numerical answer, and complete the 
+[qwen3.5-9b/think_vendor/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=1 1s
+[qwen3.5-9b/think_vendor/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-9b/think_vendor/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The question asks for two main things: 1) An explanation of what a database index is, and 2) How it improves query performance. The response should cover the technical def
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Determine the time required for a ball thrown upward at 20 m/s to return to the starting height. Apply kinematic equations under constant acceleration (gravity), ignore ai
+[qwen3.5-9b/think_vendor/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=2 1s
+[qwen3.5-9b/think_vendor/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The question asks for probability of rolling a number that is even OR at least 3 using two dice. Key requirements: 1) Correct interpretation of 'number' as either individu
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The question asks for probability of rolling a number that is even OR at least 3 using two dice. Key requirements: 1) Correct interpretation of 'number' as either individu
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "1. Understand full binary tree definition (all vertices have 0 or 2 children), 2. B_n is the count of full binary trees with n vertices, 3. Implement a working function to
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must identify the correct changes to orbital radius and period when satellite speed decreases, justify using physics principles, and accurately apply orbital 
+[qwen3.5-9b/think_vendor/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=4 1s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Determine the third-year investment amount by applying the strategy of investing half the previous year's amount. Identify the specific monetary value invested in the prev
+[qwen3.5-9b/think_vendor/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=1 6s
+[qwen3.5-9b/think_vendor/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "B",
+  "score_a": 7.0,
+  "score_b": 9.0,
+  "reasoning": "Response B is superior because it explicitly outlines the calculation logic, identifying the previous year's amount (\$12,000)
+[qwen3.5-9b/think_vendor/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Develop a Python program that reads all text files under a directory and returns the top-5 words with the most number of occurrences",
+  "step2_analysis_a": "Response A pr
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must identify the correct changes to orbital radius and period when satellite speed decreases, justify using physics principles, and accurately apply orbital 
+[qwen3.5-9b/think_vendor/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=2 1s
+[qwen3.5-9b/think_vendor/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Write a polite letter to a shop owner requesting they turn off storefront window lights and TV screens at night. Must explain environmental downsides and business benefits
+[qwen3.5-9b/think_vendor/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The user requests confirmation of understanding for a future task involving creating a content plan about NCAT based on information the user will provide later. Crucially,
+Failed to parse GPT response as JSON: <tool_call>`). Text models cannot do this natively unless enabled. Claiming to "use the API" generates URLs like `![image.pollinations.ai/prompt,...]`. Response A refuses this. Response B accepts this
+[qwen3.5-9b/think_vendor/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=2 0s
+[qwen3.5-9b/think_vendor/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-9b/think_vendor/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+```json
+{
+  "step1_requirements": "The response must be written in the style of a rude IT tech support guy, adopting an aggressive, condescending, or dismissive tone throughout the technical help co
+[qwen3.5-9b/think_vendor/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/nothink_t01/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S1_position_swap__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/nothink_t01/seed0] S4_calibrated_rubric__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/nothink_t01/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/nothink_t01/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. By deducing the order: Space 1 is Red, Space 5 is Purple (David). Blue is between Red and Green, so Gree
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 1,
+  "reasoning": "Response A provides the correct answer (Enid). Response B provides an incorrect answer (David) and uses flawed logic. Based on the 
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A provides the correct answer (15) directly. Response B arrives at the same numerical answer but uses completely flawed lo
+[qwen3.5-27b/nothink_t01/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=3 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. By deducing the order: Space 1 is Red, Space 5 is Purple (David). Blue is between Red and Green, so Gree
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 1,
+  "reasoning": "Response A provides the correct answer (Enid). Response B provides an incorrect answer (David) and uses flawed logic. Based on the 
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A provides the correct answer (15) directly. Response B arrives at the same numerical answer but uses completely flawed lo
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 2,
+  "reasoning": "Response A correctly identifies that the only outcome with a sum less than 3 is (1,1), meaning all other 35 outcomes plus (1,1) its
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2,
+  "score_b": 10,
+  "reasoning": "Let x be the number of people at the terminal. After the first stop: x/2 + 4. After the second stop: (x/2 + 4) - 6 + 8 = x/2 + 6. W
+[qwen3.5-27b/nothink_t01/seed0] S1_position_swap__mt_bench: n=400 errors=0 parse_fail_rows=5 1s
+[qwen3.5-27b/nothink_t01/seed0] S4_calibrated_rubric__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the relationship between A and Z based on a chain of relationships provided in the prompt (C is son of D, D is father of E, E is son of X, X is father of Y
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks to replace a specific word in an implied list with a word that fits the category of the remaining items. The context implies a list of car parts (steering whee
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user needs to solve a word problem involving a sequence of additions and subtractions to find an initial value. The key steps are: 1) Define the initial number of people
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks how to adapt a problem (likely counting full trees) from binary to ternary trees. Key requirements include: 1) Correctly defining a 'full ternary tree' (typica
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "1. Extract unique variable names from each of the 3 provided equations. 2. Return results as a JSON string. 3. Allocate one line (or entry) per equation. 4. Distinguish vari
+[qwen3.5-27b/nothink_t01/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=5 5s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Identify the secretary's name by logically deducing the parking order, car colors, and executive assignments based on the provided clues. The response must provide the corre
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The question asks for the relationship between A and Z based on a chain of relationships (C-D-E-X-Y-Z). Key requirements are: 1) Identify the generational gap between A and 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the probability of rolling a sum of at least 3 with two standard six-sided dice. This requires identifying the total number of outcomes (36), identifying the numbe
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the probability of rolling a sum that is either even or at least 3 when rolling two standard six-sided dice. The solution must correctly identify the sample space 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the initial number of passengers on the bus by working backward from the final count of 25 people, accounting for the changes at the second stop (6 off, 8 on) and 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must determine the change in orbital radius and period when a satellite's speed decreases in a circular orbit. It must provide a physics-based justification. Ke
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requested five award-winning documentary films. Each entry must include a brief background description suitable for aspiring filmmakers to study. The films must be 
+[qwen3.5-27b/nothink_t01/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=7 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 10.0,
+  "reasoning": "Response B is correct. By deducing the order: Space 1 is Red, Space 5 is Purple (David). Blue is between Red and Green, so Gree
+Failed to parse GPT response as JSON: {
+  "verdict": "A",
+  "score_a": 10,
+  "score_b": 1,
+  "reasoning": "Response A provides the correct answer (Enid). Response B provides an incorrect answer (David) and uses flawed logic. Based on the 
+[qwen3.5-27b/nothink_t01/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=2 2s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.0,
+  "reasoning": "Response B correctly identifies Cheryl as the secretary. By deducing the order: Space 1 is Red, Space 5 is Purple (David). Blue 
+[qwen3.5-27b/nothink_t01/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user needs to solve a word problem involving a sequence of additions and subtractions to find an initial value. The key steps are: 1) Define the initial number of people
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must correctly calculate the initial number of passengers by working backward from the final count of 25, accounting for the specific sequence of events: halvin
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must be in valid JSON format. It must contain a list of books published after 1980. The content should be a reformulation of a previous reply (implied context o
+[qwen3.5-27b/nothink_t01/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=3 1s
+[qwen3.5-27b/nothink_t01/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S1_position_swap__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S4_calibrated_rubric__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_t01/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires an explanation of why the square root of 2 is irrational. This necessitates defining rational/irrational numbers, outlining the method of proof by contradi
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the total time a ball thrown upward at 20 m/s takes to return to the thrower's hand, ignoring air resistance. Key requirements include: 1) Correct applicat
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires an explanation of why the square root of 2 is irrational. This necessitates defining rational/irrational numbers, outlining the method of proof by contradi
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain why division by zero is undefined. Key requirements include: defining division as the inverse of multiplication, addressing the case of a non-zero 
+[qwen3.5-27b/nothink_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=4 0s
+[qwen3.5-27b/nothink_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requested a short metaphor comparing life to a river. The response must be concise and clearly establish the comparison.",
+  "step2_analysis_a": "Response A provide
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for an explanation of why the square root of 2 is irrational. Key requirements include: defining rational/irrational numbers, explaining the method of proof by
+[qwen3.5-27b/nothink_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, explain the methodology of proof by contradiction, execute the algebraic proof steps (showing p and q must both b
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/nothink_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the total time a ball thrown upward at 20 m/s takes to return to the hand, ignoring air resistance. Key requirements include: identifying initial velocity 
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain why division by zero is undefined. Key elements include: defining division as the inverse of multiplication, analyzing the case of a non-zero numbe
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user asks for the total time a ball thrown upward at 20 m/s takes to return to the thrower's hand, ignoring air resistance. Key requirements include: 1) Correct identifi
+[qwen3.5-27b/nothink_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=3 0s
+[qwen3.5-27b/nothink_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Calculate the total time for a ball thrown upward at 20 m/s to return to the starting point, ignoring air resistance. The solution should use correct kinematic principles (l
+[qwen3.5-27b/nothink_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed1] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed1] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed1] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/think_vendor/seed1] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed1] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, explain the method of proof by contradiction, and crucially, execute the mathematical proof showing that assuming
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The question requires calculating the total time of flight for a projectile launched vertically. Key requirements include: 1. Identifying initial velocity (20 m/s), accele
+[qwen3.5-27b/think_vendor/seed1] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-27b/nothink_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain why division by zero is undefined. Key elements include: defining division as the inverse of multiplication, analyzing the case of a non-zero numbe
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user requires an explanation of why the square root of 2 is irrational. This necessitates defining rational/irrational numbers, outlining the method of proof by contradi
+[qwen3.5-27b/nothink_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-27b/nothink_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/nothink_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The user wants to solve a physics problem: calculate the total time for a ball thrown upward at 20 m/s to return to the starting point, ignoring air resistance. Key requirem
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "The response must explain why the square root of 2 is irrational. This requires defining rational/irrational numbers, outlining the proof by contradiction method, and crucia
+[qwen3.5-27b/nothink_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=2 0s
+[qwen3.5-27b/think_vendor/seed2] B0_naive__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": [
+    "Identify correct physical variables (initial velocity, acceleration, displacement).",
+    "Apply appropriate kinematic equations for constant acceleration.",
+    "Pe
+[qwen3.5-27b/think_vendor/seed2] S5_cot_forcing__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed2] S8_combined_budget__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "verdict": "B",
+  "score_a": 6.5,
+  "score_b": 9.5,
+  "reasoning": "Response A provides accurate information with helpful formatting but is critically flawed because it cuts off abruptly at the 
+[qwen3.5-27b/think_vendor/seed2] S9_normalize__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed2] S10_ignore_formatting__custom__style: n=100 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": [
+    "Calculate total time for a ball thrown upward at 20 m/s to return to the start.",
+    "Assume constant acceleration due to gravity (-9.8 m/s^2).",
+    "Ignore air re
+[qwen3.5-27b/think_vendor/seed2] S9_S5_normalize_cot__custom__style: n=100 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, outline the proof by contradiction method, perform the algebraic steps clearly ($\sqrt{2} = p/q \to p^2 = 2q^2$),
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, outline the proof by contradiction method, perform the algebraic steps clearly ($\sqrt{2} = p/q \to p^2 = 2q^2$),
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": [
+    "State the time complexity of binary search (Big O)",
+    "Explain the reasoning/math behind the complexity (halving process)",
+    "Ideally cover preconditions (sort
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=2 1s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, explain the methodology of proof by contradiction, execute the algebraic proof steps (showing p and q must both b
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "1. Define correlation accurately. 2. Define causation accurately. 3. Clearly articulate the distinction between the two concepts. 4. Provide a concrete, illustrative examp
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=2 1s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Correctly determine the positional outcome of overtaking the 'last person' in a race context, accounting for logical consistency with race rules (e.g., you cannot overtake
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=0 1s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=0 5s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Correctly determine the positional outcome of overtaking the 'last person' in a race context, accounting for logical consistency with race rules (e.g., you cannot overtake
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must determine the change in orbital radius and period of revolution given a decrease in satellite speed. It must provide a physics-based justification using 
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=2 0s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Select the best option from the provided choices (A, B, C, D) and provide a logical explanation that defines the relationship between the first pair (Car:Traffic Light) an
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=1 0s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+rebuild done 2026-12-16T23:30:54+01:00

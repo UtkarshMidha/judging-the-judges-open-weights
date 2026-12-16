@@ -1,0 +1,23 @@
+job=43592 label=qwen3.5-27b model=Qwen/Qwen3.5-27B rev=81a287ca484a5e71148f5beb7f367bb5286d70f9 cells=$WORKDIR/jobs/cells/27b_think_mtbench.txt start=2026-12-16T22:47:30+01:00
+index, uuid, name
+0, GPU-6b1f2515-1e1a-d246-3086-f3ea3a2612cc, NVIDIA H200 NVL
+1, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Correctly determine the positional outcome of overtaking the 'last person' in a race context, accounting for logical consistency with race rules (e.g., you cannot overtake
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must determine the change in orbital radius and period of revolution given a decrease in satellite speed. It must provide a physics-based justification using 
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=2 350s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=0 286s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=0 287s
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=0 902s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Correctly determine the positional outcome of overtaking the 'last person' in a race context, accounting for logical consistency with race rules (e.g., you cannot overtake
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=1 5s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+done 2026-12-16T23:19:04+01:00
