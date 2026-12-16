@@ -52,6 +52,11 @@ def main(outdir):
                "word_recall_mean": sum(rec) / len(rec),
                "n_recall_below_0.95": sum(x < 0.95 for x in rec),
                "mean_len_ratio_norm_over_md": sum(r["len_norm"] / r["len_md"] for r in rows) / len(rows),
+               "residual_markup_responses": {k: sum(bool(re.search(rx, r["normalized"])) for r in rows) for k, rx in
+                                             {"bold": r"\*\*", "header": r"(?m)^#{1,6} ", "bullet": r"(?m)^\s*[*+-] ",
+                                              "table_row": r"(?m)^\s*\|.*\|", "rule": r"(?m)^-{3,}\s*$"}.items()},
+               "code_fences_total": sum(len(re.findall(r"```.*?```", r["markdown"], re.S)) for r in rows),
+               "code_fences_kept_verbatim": sum(b in r["normalized"] for r in rows for b in re.findall(r"```.*?```", r["markdown"], re.S)),
                "lowest": [(r["id"], round(r["recall_md_to_norm"], 3)) for r in sorted(rows, key=lambda r: r["recall_md_to_norm"])[:5]]}
     (out / "s9_content_check.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
     sample = random.Random(20261216).sample(rows, 15)
