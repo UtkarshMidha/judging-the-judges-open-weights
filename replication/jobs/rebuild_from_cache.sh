@@ -5,6 +5,7 @@
 # every row equal to the single response now in the cache (one file per request key). Any cache miss
 # cannot reach a model and surfaces as an error row, which the run-health table then reports.
 set -uo pipefail
+# usage: rebuild_from_cache.sh [all|qwen]
 T=$WORKDIR
 DEAD=http://127.0.0.1:9/v1   # nothing listens here
 ALL8=B0_naive,S1_position_swap,S4_calibrated_rubric,S5_cot_forcing,S8_combined_budget,S9_normalize,S10_ignore_formatting,S9_S5_normalize_cot
@@ -23,6 +24,6 @@ qwen() {  # label hf_repo revision: identical cell list to jobs/run_judge.sbatch
 qwen qwen3.5-4b Qwen/Qwen3.5-4B 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
 qwen qwen3.5-9b Qwen/Qwen3.5-9B c202236235762e1c871ad0ccb60c8ee5ba337b9a
 qwen qwen3.5-27b Qwen/Qwen3.5-27B 81a287ca484a5e71148f5beb7f367bb5286d70f9
-run llama-3.3-70b meta-llama/Llama-3.3-70B-Instruct 6f6073b423013f6a7d4d9f39144961bfbfbc386b \
+[ "${1:-all}" = qwen ] || run llama-3.3-70b meta-llama/Llama-3.3-70B-Instruct 6f6073b423013f6a7d4d9f39144961bfbfbc386b \
   --mode nothink_t01 --seed 0 --strategies $ALL8 --benchmarks custom,mt_bench,llmbar
 echo "rebuild done $(date -Is)"
