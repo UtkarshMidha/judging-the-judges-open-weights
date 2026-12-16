@@ -1,4 +1,6 @@
-# Judging the Judges with Open Weights
+# Markdown Still Wins
+
+A pre-registered open-weight replication of bias mitigation in LLM-as-a-Judge.
 
 Code, data and pre-registration for an open-weight, pre-registered replication of
 *Judging the Judges: A Systematic Evaluation of Bias Mitigation Strategies in LLM-as-a-Judge Pipelines*
