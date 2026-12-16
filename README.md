@@ -43,7 +43,9 @@ python analysis_open/tables.py  out/numbers.json out/tables
 python analysis_open/verify_independent.py replication/results/results_open out/numbers.json
 ```
 
-`analyze.py` is deterministic: its output is byte-identical to `replication/results/analysis_final/`.
+`analyze.py` is deterministic: `out/numbers.json` is byte-identical to `replication/results/analysis_final/numbers.json`,
+and `report.md` differs only in the line that names the input folder. `verify_independent.py` re-computes 450
+reported values from the raw results with separate code and should report 0 mismatches.
 
 ## Re-run a judge
 
