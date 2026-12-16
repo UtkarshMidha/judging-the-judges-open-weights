@@ -10,3 +10,4 @@ paper/*.log
 paper/*.out
 paper/*.run.xml
 paper/build.log
+results/cache_open.tar.gz
