@@ -6,6 +6,15 @@
  "word_recall_mean": 0.9997866666666667,
  "n_recall_below_0.95": 0,
  "mean_len_ratio_norm_over_md": 0.9153073685426459,
+ "residual_markup_responses": {
+  "bold": 4,
+  "header": 0,
+  "bullet": 0,
+  "table_row": 0,
+  "rule": 0
+ },
+ "code_fences_total": 2,
+ "code_fences_kept_verbatim": 2,
  "lowest": [
   [
    "style_031",

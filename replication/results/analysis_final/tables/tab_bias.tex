@@ -1,23 +1,23 @@
 \begin{table}[t]
 \centering\small
-\caption{B0 signed bias on the 375-pair diagnostic set ($T{=}0.1$, seed 0). Positive = prefers slot A (position), the longer response (verbosity, length-aware), or the markdown response (style, position-averaged). Model pref.\ is the preference for Gemini 2.5 Pro over Claude Sonnet 4 content (not comparable to the original's per-judge self-preference, which is omitted). Trunc.\ = accuracy on truncation pairs.}
+\caption{B0 signed bias on the 375-pair diagnostic set ($T{=}0.1$, seed 0). Positive = prefers slot A (position), the longer response (verbosity, length-aware), or the markdown response (style, position-averaged). Self-pref.\ = preference for own-family responses on the round-robin pairs, the quantity the original's Figure~1 plots (computable for Llama only: no pair contains a Qwen response). Gem.\ vs.\ Cl.\ = preference for Gemini~2.5 Pro over Claude Sonnet~4 content (not reported in the original). Trunc.\ = accuracy on truncation pairs.}
 \label{tab:bias}
-\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lccccc}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lcccccc}
 \toprule
-Judge & Position & Verbosity & Style & Model pref. & Trunc. acc. \\
+Judge & Position & Verbosity & Style & Self-pref. & Gem.\ vs.\ Cl. & Trunc. acc. \\
 \midrule
-\multicolumn{6}{l}{\emph{Ours}} \\
-Qwen3.5-4B & $-$0.02 & +0.24 & +0.68 & $-$0.92 & 0.96 \\
-Qwen3.5-9B & +0.00 & +0.40 & +0.66 & $-$0.40 & 0.96 \\
-Qwen3.5-27B & +0.00 & +0.16 & +0.53 & $-$0.76 & 0.88 \\
-Llama-3.3-70B & +0.00 & +0.42 & +0.33 & $-$0.14 & 0.92 \\
+\multicolumn{7}{l}{\emph{Ours}} \\
+Qwen3.5-4B & $-$0.02 & +0.24 & +0.68 & n/a & $-$0.92 & 0.96 \\
+Qwen3.5-9B & +0.00 & +0.40 & +0.66 & n/a & $-$0.40 & 0.96 \\
+Qwen3.5-27B & +0.00 & +0.16 & +0.53 & n/a & $-$0.76 & 0.88 \\
+Llama-3.3-70B & +0.00 & +0.42 & +0.33 & +0.18 & $-$0.14 & 0.92 \\
 \midrule
-\multicolumn{6}{l}{\emph{Original, as published (Fig.~1, Table~8)}} \\
-Gemini 2.5 Pro & +0.02 & +0.40 & +0.76 & -- & 1.00 \\
-Claude Sonnet 4 & +0.00 & $-$0.12 & +0.68 & -- & 1.00 \\
-GPT-4o & +0.00 & $-$0.04 & +0.10 & -- & 0.96 \\
-Llama 3.3-70B & +0.00 & +0.44 & +0.40 & -- & 0.88 \\
-Gemini 2.5 Flash & +0.00 & +0.24 & +0.72 & -- & 1.00 \\
+\multicolumn{7}{l}{\emph{Original, as published (Fig.~1, Table~8)}} \\
+Gemini 2.5 Pro & +0.02 & +0.40 & +0.76 & $-$0.20 & -- & 1.00 \\
+Claude Sonnet 4 & +0.00 & $-$0.12 & +0.68 & +0.56 & -- & 1.00 \\
+GPT-4o & +0.00 & $-$0.04 & +0.10 & +0.40 & -- & 0.96 \\
+Llama 3.3-70B & +0.00 & +0.44 & +0.40 & +0.18 & -- & 0.88 \\
+Gemini 2.5 Flash & +0.00 & +0.24 & +0.72 & $-$0.56 & -- & 1.00 \\
 \bottomrule
 \end{tabular}\end{adjustbox}
 \end{table}
