@@ -169,7 +169,8 @@ def style_scores_multi(list_of_rows):
     per_seed = [style_scores(r) for r in list_of_rows if r]
     if not per_seed:
         return {}
-    qs = set.intersection(*(set(s) for s in per_seed))
+    # sorted: set order varies with PYTHONHASHSEED and would make the bootstrap CIs non-reproducible
+    qs = sorted(set.intersection(*(set(s) for s in per_seed)))
     return {q: float(np.mean([s[q] for s in per_seed])) for q in qs}
 
 
