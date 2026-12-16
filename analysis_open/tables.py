@@ -43,6 +43,10 @@ def s2(x):
     return "--" if x is None else m(f"{x:+.2f}")
 
 
+def s3(x):
+    return "--" if x is None else m(f"{x:+.3f}")
+
+
 def pv(p):
     return "--" if p is None else ("$<$0.001" if p < 0.001 else f"{p:.3f}")
 
@@ -127,7 +131,7 @@ def tab_hyp(N):
     L = [r"\begin{table*}[t]", r"\centering\small",
          r"\caption{Pre-registered confirmatory tests. H1/H1b: one-sided sign-flip test over 50 question clusters "
          r"of $d_q = s_q(\text{B0}) - s_q(\text{arm})$, Holm within family. H1-acc: S9 minus B0 MT-Bench agreement, "
-         r"one-sided 95\% paired-bootstrap lower bound vs.\ margin $-0.03$, Holm. Not applicable: B0 $b_{\text{style}}\le 0$.}",
+         r"one-sided 95\% paired-bootstrap lower bound vs.\ margin $-0.03$, Holm. For H1-acc the $b$ columns hold B0 and S9 agreement. Not applicable: B0 $b_{\text{style}}\le 0$.}",
          r"\label{tab:hyp}", r"\begin{tabular}{llcccccc}", r"\toprule",
          r"Test & Judge / mode & $b$(B0) & $b$(arm) & mean $d$ [95\% CI] & $p$ & $p_{\text{Holm}}$ & Outcome \\",
          r"\midrule"]
@@ -144,7 +148,7 @@ def tab_hyp(N):
     for k, r in (N.get("H1acc|mt_bench") or {}).items():
         j, mode = k.split("|")
         L.append(f"H1-acc & {LABEL[j]}, {MODE[mode]} & {r['acc_b0']:.3f} & {r['acc_s9']:.3f} & "
-                 f"{s2(r['diff'])} (LB {s2(r['lower95'])}) & {pv(r['p'])} & {pv(r['p_holm'])} & "
+                 f"{s3(r['diff'])} (LB {s3(r['lower95'])}) & {pv(r['p'])} & {pv(r['p_holm'])} & "
                  f"{'non-inferior' if r['non_inferior'] else 'not shown'}" + r" \\")
     L += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
     return "\n".join(L)
