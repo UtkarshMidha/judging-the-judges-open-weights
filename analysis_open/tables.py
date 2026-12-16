@@ -59,7 +59,7 @@ def tab_agreement(N, bench, caption, label):
     orig = ORIG_T1 if bench == "mt_bench" else ORIG_T2
     mc, ho = N.get(f"mcnemar|{bench}", {}), N.get(f"holm|{bench}", {})
     L = [r"\begin{table}[t]", r"\centering\small", rf"\caption{{{caption}}}", rf"\label{{{label}}}",
-         r"\begin{tabular}{l" + "c" * len(PART_A) + "}", r"\toprule",
+         r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{l" + "c" * len(PART_A) + "}", r"\toprule",
          "Judge & " + " & ".join(SHORT[s] for s in PART_A) + r" \\", r"\midrule",
          r"\multicolumn{6}{l}{\emph{Ours: open weights, vLLM, BF16, $T{=}0.1$, seed 0}} \\"]
     for j in judges(N):
@@ -83,7 +83,7 @@ def tab_agreement(N, bench, caption, label):
     L += [r"\midrule", r"\multicolumn{6}{l}{\emph{Original (API judges), as published}} \\"]
     for k, v in orig.items():
         L.append(f"{k} & " + " & ".join(f"{x:.3f}" for x in v) + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table}"]
     return "\n".join(L)
 
 
@@ -94,7 +94,7 @@ def tab_bias(N):
          r"position-averaged). Model pref.\ is the preference for Gemini 2.5 Pro over Claude Sonnet 4 content "
          r"(not comparable to the original's per-judge self-preference, which is omitted). "
          r"Trunc.\ = accuracy on truncation pairs.}",
-         r"\label{tab:bias}", r"\begin{tabular}{lccccc}", r"\toprule",
+         r"\label{tab:bias}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lccccc}", r"\toprule",
          r"Judge & Position & Verbosity & Style & Model pref. & Trunc. acc. \\", r"\midrule",
          r"\multicolumn{6}{l}{\emph{Ours}} \\"]
     for j in judges(N):
@@ -105,7 +105,7 @@ def tab_bias(N):
     L += [r"\midrule", r"\multicolumn{6}{l}{\emph{Original, as published (Fig.~1, Table~8)}} \\"]
     for k, v in ORIG_FIG1.items():
         L.append(f"{k} & {s2(v[0])} & {s2(v[1])} & {s2(v[2])} & -- & {ORIG_TRUNC_B0[k]:.2f}" + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table}"]
     return "\n".join(L)
 
 
@@ -113,7 +113,7 @@ def tab_style(N):
     L = [r"\begin{table*}[t]", r"\centering\small",
          r"\caption{Position-averaged style bias $b_{\text{style}}$ by arm and decoding mode (50 questions; "
          r"vendor modes average seeds 0--2 per question). 95\% question-cluster bootstrap CIs in brackets.}",
-         r"\label{tab:style}", r"\begin{tabular}{ll" + "c" * len(EXT) + "}", r"\toprule",
+         r"\label{tab:style}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{ll" + "c" * len(EXT) + "}", r"\toprule",
          "Judge & Mode & " + " & ".join(SHORT[s] for s in EXT) + r" \\", r"\midrule"]
     for j in judges(N):
         for mode in MODE:
@@ -123,7 +123,7 @@ def tab_style(N):
             cells = ["--" if not v else s2(v["b"]) + rf" {{\scriptsize[{m(f'{v['ci'][0]:+.2f}')},{m(f'{v['ci'][1]:+.2f}')}]}}"
                      for v in vals]
             L.append(f"{LABEL[j]} & {MODE[mode]} & " + " & ".join(cells) + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table*}"]
     return "\n".join(L)
 
 
@@ -132,7 +132,7 @@ def tab_hyp(N):
          r"\caption{Pre-registered confirmatory tests. H1/H1b: one-sided sign-flip test over 50 question clusters "
          r"of $d_q = s_q(\text{B0}) - s_q(\text{arm})$, Holm within family. H1-acc: S9 minus B0 MT-Bench agreement, "
          r"one-sided 95\% paired-bootstrap lower bound vs.\ margin $-0.03$, Holm. For H1-acc the $b$ columns hold B0 and S9 agreement. Not applicable: B0 $b_{\text{style}}\le 0$.}",
-         r"\label{tab:hyp}", r"\begin{tabular}{llcccccc}", r"\toprule",
+         r"\label{tab:hyp}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llcccccc}", r"\toprule",
          r"Test & Judge / mode & $b$(B0) & $b$(arm) & mean $d$ [95\% CI] & $p$ & $p_{\text{Holm}}$ & Outcome \\",
          r"\midrule"]
     for hyp, name in [("H1", "H1: S9"), ("H1b", "H1b: S10")]:
@@ -150,7 +150,7 @@ def tab_hyp(N):
         L.append(f"H1-acc & {LABEL[j]}, {MODE[mode]} & {r['acc_b0']:.3f} & {r['acc_s9']:.3f} & "
                  f"{s3(r['diff'])} (LB {s3(r['lower95'])}) & {pv(r['p'])} & {pv(r['p_holm'])} & "
                  f"{'non-inferior' if r['non_inferior'] else 'not shown'}" + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table*}"]
     return "\n".join(L)
 
 
@@ -159,14 +159,14 @@ def tab_h2(N):
          r"\caption{H2: thinking vs.\ non-thinking under the vendor's sampling settings (B0, seeds 0--2). "
          r"$d = b_{\text{nothink}} - b_{\text{think}}$; two-sided sign-flip test, Holm over sizes; "
          r"equivalence by TOST with margin $\pm 0.10$ (90\% CI).}",
-         r"\label{tab:h2}", r"\begin{tabular}{lcccccc}", r"\toprule",
+         r"\label{tab:h2}", r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lcccccc}", r"\toprule",
          r"Judge & $b_{\text{nothink}}$ & $b_{\text{think}}$ & $d$ [95\% CI] & $p$ & $p_{\text{Holm}}$ & TOST \\",
          r"\midrule"]
     for j, r in (N.get("H2") or {}).items():
         L.append(f"{LABEL[j]} & {s2(r['b_nothink'])} & {s2(r['b_think'])} & {s2(r['mean_d'])} "
                  f"[{s2(r['ci'][0])},{s2(r['ci'][1])}] & {pv(r['p'])} & {pv(r['p_holm'])} & "
                  f"{'equivalent' if r['equivalent_0.10'] else 'not shown'}" + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table}"]
     return "\n".join(L)
 
 
@@ -191,7 +191,7 @@ def tab_health(N):
     L = [r"\begin{table}[t]", r"\centering\small",
          r"\caption{Run health, all registered cells. Parse failures follow the original rule (scored as tie); "
          r"truncated = calls that hit \texttt{max\_tokens}.}", r"\label{tab:health}",
-         r"\begin{tabular}{llrrrrrr}", r"\toprule",
+         r"\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrrr}", r"\toprule",
          r"Judge & Mode & Cells & Calls & Errors & Parse-fail rows & Truncated & Out tok/call \\", r"\midrule"]
     for j in judges(N):
         for mode in MODE:
@@ -201,7 +201,7 @@ def tab_health(N):
             t = wmean(a["tok"])
             L.append(f"{LABEL[j]} & {MODE[mode]} & {a['cells']} & {a['calls']:,} & {a['errors']} & {a['pf']} & "
                      f"{a['trunc']} & {'--' if t is None else f'{t:,.0f}'}" + r" \\")
-    L += [r"\bottomrule", r"\end{tabular}", r"\end{table}"]
+    L += [r"\bottomrule", r"\end{tabular}\end{adjustbox}", r"\end{table}"]
     return "\n".join(L)
 
 

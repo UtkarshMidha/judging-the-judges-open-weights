@@ -112,7 +112,7 @@ def fig_mtbench(N, out):
             ax.errorbar(xs, y, yerr=[lo, hi], fmt=MARK[j], ms=5, color=COLOR[j], ecolor=COLOR[j],
                         elinewidth=1, capsize=0, label=LABEL[j], mec="white", mew=0.6)
         if bench == "mt_bench":
-            ax.plot(x + (0.4 - width / 2 if "llama-3.3-70b" in js else 0.45),
+            ax.plot(x + (0.4 - width / 2 + 0.1 if "llama-3.3-70b" in js else 0.45),
                     [ORIG_T1_LLAMA[s] for s in PART_A], marker="^", ls="none", ms=6, mfc="none",
                     mec=COLOR["llama-3.3-70b"], mew=1.2, label="Llama-3.3-70B (original, Vertex)")
         ax.set_xticks(x, [SHORT[s] for s in PART_A])
@@ -141,29 +141,34 @@ def fig_style_arms(N, out):
         ax.axhline(0, color=TEXT2, lw=0.8)
         ax.set_xticks(x, [SHORT[s] for s in EXT], rotation=45, ha="right", fontsize=7.5)
         ax.set_title(MODES[m], fontsize=8, color=TEXT)
-        ax.set_ylim(-1.05, 1.05)
+        ax.set_ylim(-0.15, 1.0)
     axes[0][0].set_ylabel("Style bias $b_{style}$ (+ = prefers markdown)")
     handles, labels = axes[0][0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=len(js), fontsize=7.5)
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, -0.06), ncol=len(js), fontsize=7.5)
     save(fig, out, "fig_style_arms")
 
 
 def fig_thinking(N, out):
+    # H2 as a forest plot: effect of switching thinking ON (think - nothink), 95% CI, TOST band.
     H = N.get("H2") or {}
     js = [j for j in judges_in(N) if j in H]
     if not js:
         return
-    fig, ax = plt.subplots(figsize=(3.3, 2.3))
+    fig, ax = plt.subplots(figsize=(3.4, 1.7))
+    ax.axvspan(-0.10, 0.10, color="#efefef", zorder=0)
+    ax.axvline(0, color=TEXT2, lw=0.8)
     for k, j in enumerate(js):
         r = H[j]
-        ax.plot([0, 1], [r["b_nothink"], r["b_think"]], color=COLOR[j], marker=MARK[j], ms=6,
-                mec="white", mew=0.6, label=LABEL[j])
-        ax.text(1.06, r["b_think"], f"{LABEL[j].split('-')[1]}  Δ={-r['mean_d']:+.2f}", va="center",
-                fontsize=7.5, color=TEXT)
-    ax.set_xticks([0, 1], ["Non-thinking", "Thinking"])
-    ax.set_xlim(-0.2, 1.55)
-    ax.axhline(0, color=TEXT2, lw=0.8)
-    ax.set_ylabel("B0 style bias $b_{style}$\n(vendor sampling, 3 seeds)")
+        e, lo, hi = -r["mean_d"], -r["ci"][1], -r["ci"][0]
+        ax.errorbar(e, k, xerr=[[e - lo], [hi - e]], fmt=MARK[j], color=COLOR[j], ms=6, mec="white", mew=0.6,
+                    elinewidth=1.2, capsize=0)
+        ax.text(0.31, k, f"p_Holm = {r['p_holm']:.2f}", va="center", fontsize=7, color=TEXT2)
+    ax.set_yticks(range(len(js)), [LABEL[j] for j in js])
+    ax.set_ylim(-0.6, len(js) - 0.4)
+    ax.invert_yaxis()
+    ax.set_xlim(-0.3, 0.3)
+    ax.grid(axis="y", visible=False)
+    ax.set_xlabel("Change in B0 $b_{style}$ when thinking is on\n(vendor sampling, 3 seeds; band = \u00b10.10)")
     save(fig, out, "fig_thinking")
 
 
