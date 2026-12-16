@@ -1,0 +1,42 @@
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__custom: n=375 errors=0 parse_fail_rows=0 1s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__custom: n=375 errors=0 parse_fail_rows=0 1s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=0 1s
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 1s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=0 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__mt_bench: n=400 errors=0 parse_fail_rows=1 1s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+Failed to parse GPT response as JSON: {
+  "step1_requirements": "Extract the name of the book, the author, the main character, and the year of publication for each text in the specified format",
+  "scores_a": {"accuracy": 5, "relevance": 
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__mt_bench: n=400 errors=0 parse_fail_rows=1 1s
+Failed to parse GPT response as JSON: {
+  "verdict": "B",
+  "score_a": 2.0,
+  "score_b": 9.5,
+  "reasoning": "Let's denote the initial number of people as x. At the first stop, x/2 people got down and 4 got in, resulting in x/2 + 4 people
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__mt_bench: n=400 errors=0 parse_fail_rows=1 0s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__mt_bench: n=400 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S1_position_swap__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S4_calibrated_rubric__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 0s
+[llama-3.3-70b/nothink_t01/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 0s

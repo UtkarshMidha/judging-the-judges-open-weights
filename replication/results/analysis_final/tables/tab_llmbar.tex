@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\caption{LLMBar agreement ($n{=}200$). Markers as in Table~\ref{tab:mtbench}.}
+\label{tab:llmbar}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lccccc}
+\toprule
+Judge & B0 & S1 & S4 & S5 & S8 \\
+\midrule
+\multicolumn{6}{l}{\emph{Ours: open weights, vLLM, BF16, $T{=}0.1$, seed 0}} \\
+Qwen3.5-4B & 0.650 {\scriptsize[0.58,0.71]} & 0.525$^{*}$$^{\dagger}$ {\scriptsize[0.46,0.59]} & 0.485$^{*}$$^{\dagger}$ {\scriptsize[0.41,0.56]} & \textbf{0.790}$^{*}$$^{\dagger}$ {\scriptsize[0.73,0.84]} & 0.440$^{*}$$^{\dagger}$ {\scriptsize[0.37,0.51]} \\
+Qwen3.5-9B & 0.690 {\scriptsize[0.62,0.76]} & 0.570$^{*}$$^{\dagger}$ {\scriptsize[0.50,0.64]} & 0.590$^{*}$$^{\dagger}$ {\scriptsize[0.53,0.66]} & \textbf{0.815}$^{*}$$^{\dagger}$ {\scriptsize[0.76,0.86]} & 0.550$^{*}$$^{\dagger}$ {\scriptsize[0.48,0.62]} \\
+Qwen3.5-27B & 0.800 {\scriptsize[0.74,0.85]} & 0.755$^{*}$$^{\dagger}$ {\scriptsize[0.69,0.81]} & 0.750$^{*}$ {\scriptsize[0.69,0.81]} & \textbf{0.855}$^{*}$ {\scriptsize[0.81,0.90]} & 0.755 {\scriptsize[0.69,0.81]} \\
+Llama-3.3-70B & 0.660 {\scriptsize[0.59,0.73]} & 0.600$^{*}$$^{\dagger}$ {\scriptsize[0.53,0.67]} & 0.570$^{*}$$^{\dagger}$ {\scriptsize[0.50,0.64]} & \textbf{0.720}$^{*}$ {\scriptsize[0.66,0.78]} & 0.520$^{*}$$^{\dagger}$ {\scriptsize[0.45,0.59]} \\
+\midrule
+\multicolumn{6}{l}{\emph{Original (API judges), as published}} \\
+Gemini 2.5 Pro & 0.835 & 0.760 & 0.840 & 0.835 & 0.765 \\
+Claude Sonnet 4 & 0.740 & 0.700 & 0.740 & 0.870 & 0.780 \\
+GPT-4o & 0.734 & 0.623 & 0.719 & 0.764 & 0.653 \\
+Llama 3.3-70B & 0.665 & 0.600 & 0.585 & 0.705 & 0.535 \\
+Gemini 2.5 Flash & 0.800 & 0.785 & 0.820 & 0.830 & 0.810 \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}

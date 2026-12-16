@@ -1,0 +1,15 @@
+job=43591 label=qwen3.5-27b model=Qwen/Qwen3.5-27B rev=81a287ca484a5e71148f5beb7f367bb5286d70f9 cells=$WORKDIR/jobs/cells/27b_think_llmbar.txt start=2026-12-16T22:47:30+01:00
+index, uuid, name
+0, GPU-e694e438-caae-b045-e6c4-c48914cfe76b, NVIDIA H200 NVL
+1, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__llmbar: n=200 errors=0 parse_fail_rows=0 173s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__llmbar: n=200 errors=0 parse_fail_rows=0 133s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__llmbar: n=200 errors=0 parse_fail_rows=0 117s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "Select the best option from the provided choices (A, B, C, D) and provide a logical explanation that defines the relationship between the first pair (Car:Traffic Light) an
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__llmbar: n=200 errors=0 parse_fail_rows=1 418s
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__llmbar: n=200 errors=0 parse_fail_rows=0 99s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__llmbar: n=200 errors=0 parse_fail_rows=0 66s
+done 2026-12-16T23:05:23+01:00

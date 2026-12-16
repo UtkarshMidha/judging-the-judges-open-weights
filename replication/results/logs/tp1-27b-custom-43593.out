@@ -1,0 +1,34 @@
+job=43593 label=qwen3.5-27b model=Qwen/Qwen3.5-27B rev=81a287ca484a5e71148f5beb7f367bb5286d70f9 cells=$WORKDIR/jobs/cells/27b_think_custom.txt start=2026-12-16T22:48:14+01:00
+index, uuid, name
+0, GPU-9d4c724c-0f35-d6ab-50a6-589a6e0a7f69, NVIDIA H200 NVL
+1, GPU-f40943e4-7ac7-bc33-d924-5c51033ebbac, NVIDIA H200 NVL
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, explain the methodology of proof by contradiction, execute the algebraic proof steps (showing p and q must both b
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "1. Define correlation accurately. 2. Define causation accurately. 3. Clearly articulate the distinction between the two concepts. 4. Provide a concrete, illustrative examp
+[qwen3.5-27b/think_vendor/seed0] S9_S5_normalize_cot__custom: n=375 errors=0 parse_fail_rows=2 225s
+[qwen3.5-27b/think_vendor/seed0] S10_ignore_formatting__custom: n=375 errors=0 parse_fail_rows=0 172s
+[qwen3.5-27b/think_vendor/seed0] S9_normalize__custom: n=375 errors=0 parse_fail_rows=0 133s
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, outline the proof by contradiction method, perform the algebraic steps clearly ($\sqrt{2} = p/q \to p^2 = 2q^2$),
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": "The response must define rational and irrational numbers, outline the proof by contradiction method, perform the algebraic steps clearly ($\sqrt{2} = p/q \to p^2 = 2q^2$),
+Failed to parse GPT response as JSON: 
+
+{
+  "step1_requirements": [
+    "State the time complexity of binary search (Big O)",
+    "Explain the reasoning/math behind the complexity (halving process)",
+    "Ideally cover preconditions (sort
+[qwen3.5-27b/think_vendor/seed0] S8_combined_budget__custom: n=375 errors=0 parse_fail_rows=2 362s
+[qwen3.5-27b/think_vendor/seed0] S5_cot_forcing__custom: n=375 errors=0 parse_fail_rows=0 0s
+[qwen3.5-27b/think_vendor/seed0] B0_naive__custom: n=375 errors=0 parse_fail_rows=0 0s
+done 2026-12-16T23:04:07+01:00
