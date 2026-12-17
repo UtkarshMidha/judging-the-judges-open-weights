@@ -180,15 +180,17 @@ def fig_thinking(N, out):
     for k, j in enumerate(js):
         r = H[j]
         e, lo, hi = -r["mean_d"], -r["ci"][1], -r["ci"][0]
-        ax.errorbar(e, k, xerr=[[e - lo], [hi - e]], fmt=MARK[j], color=COLOR[j], ms=6, mec="white", mew=0.6,
-                    elinewidth=1.2, capsize=0)
+        ax.errorbar(e, k, xerr=[[e - lo], [hi - e]], fmt="none", ecolor=COLOR[j], elinewidth=0.9, capsize=0)
+        lo9, hi9 = -r["ci90"][1], -r["ci90"][0]  # 90% CI: the interval TOST uses
+        ax.plot([lo9, hi9], [k, k], color=COLOR[j], lw=3.2, solid_capstyle="butt")
+        ax.plot(e, k, MARK[j], color=COLOR[j], ms=6, mec="white", mew=0.6)
         ax.text(0.31, k, f"$p_{{\\mathrm{{Holm}}}}$ = {r['p_holm']:.2f}", va="center", fontsize=7, color=TEXT2)
     ax.set_yticks(range(len(js)), [LABEL[j] for j in js])
     ax.set_ylim(-0.6, len(js) - 0.4)
     ax.invert_yaxis()
     ax.set_xlim(-0.3, 0.3)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Change in B0 $b_{\\mathrm{style}}$ when thinking is on\n(vendor sampling, 3 seeds; band = \u00b10.10)")
+    ax.set_xlabel("Change in B0 $b_{\\mathrm{style}}$ when thinking is on\n(vendor settings, 3 seeds; thick = 90% CI, thin = 95% CI)")
     save(fig, out, "fig_thinking")
 
 

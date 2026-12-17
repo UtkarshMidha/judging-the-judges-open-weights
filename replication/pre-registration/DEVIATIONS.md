@@ -66,3 +66,22 @@ Each entry says when it was logged and whether it changes any pre-registered ana
   - Both code fences are kept verbatim.
   - The author reviewed 15 seeded-random pairs (`s9_review_sheet.md`): content was preserved in 15/15.
 - **Original-paper values.** Tables 1, 2, 7 and 8 and Figure 1 were re-checked against the PDF text. The original's untested recommendation ("normalize formatting before judging or explicitly instruct judges to disregard it", §5.1/§5.4) is now cited as the motivation for S9 and S10.
+
+## 2026-12-17 (later): changes after an external review (no hypothesis, test, parameter or sample change)
+
+- **Holm family size (deviation, now logged).** PREREG §5 sets Holm over "(up to) 6" judge × mode tests for H1 and "its own family of 6" for H1b. These were written before Llama access was known. The reported tables adjust over 7 cells (Llama included); H1-acc also uses 7.
+  - With the registered m = 6 (Qwen only), every decision is unchanged. H1: 4B nothink 0.001 and 4B think 0.034; all others ≥ 0.13. H1b: 4B nothink 0.064; all other Qwen cells ≤ 0.003.
+  - Computed by `analysis_open/extras.py` (`H1_extra`, `H1b_extra`, field `p_holm_m6`).
+- **Wording of H2.** PREREG says "matched vendor sampling". It meant that each mode runs at its own vendor-recommended settings (PREREG §3), which differ in temperature (0.7 vs 1.0) and top-p (0.8 vs 0.95). The paper now says this and names it as a confound. No matched-sampling arm was run.
+- **Registered analysis now reported.** H1-acc on LLMBar (secondary) was computed by `analyze.py` from the start (`H1acc|llmbar`) but not shown in the paper. It is now shown.
+- **"No effect" wording.** Following PREREG §5, non-significant cells that do not pass TOST (90% CI, ±0.10) are now called "inconclusive". None of the non-significant H1, H1b or H2 cells passes TOST.
+- **Added analyses (not pre-registered), in `analysis_open/extras.py` → `analysis_final/extras.json`:**
+  - b_style decomposed into tie rate and decisive markdown share;
+  - 90% CIs for every H1/H1b cell;
+  - McNemar tests for every arm in thinking mode, for S10, and for thinking B0 vs original-protocol B0;
+  - output tokens on matched inputs (B0, style subset, seeds 0–2);
+  - verbosity by characters and on the 30 pairs that differ by ≥ 20% in words;
+  - MT-Bench agreement without the 19 repeated rows (381 distinct pairs; 4 of 18 repeat groups have conflicting gold labels);
+  - request accounting: 69,975 requests in the 240 cells with distinct requests, 57,248 distinct cache keys; S1's first call equals the B0 request in every row.
+- **Duplicate answers (clarified).** Only Qwen3.5-27B think_vendor seed 0 overlapped (helper jobs 43591–43593 alongside main job 43589). At most 5,904 distinct requests were exposed. The kept response is the last one written, decided by timing, not by content. Llama's two jobs ran different benchmarks, so no Llama request was answered twice; the earlier text listing Llama among overlapping cells was wrong.
+- **Commit mapping.** Run manifests record working-repository commits 787aa2e and 0cf6a0f. In the public history these are ce613fc and b879b77, with byte-identical trees (4f38f87… and 99ebf11…). See `replication/COMMIT_MAP.md`.

@@ -24,16 +24,19 @@ and an instruction to ignore formatting (S10), plus the effect of thinking mode.
 |---|---|
 | `replication/pre-registration/PREREG.md` | Hypotheses, tests and margins, committed before the first judge call |
 | `replication/pre-registration/DEVIATIONS.md` | Every deviation, dated |
-| `replication/results/results_open/` | Per-instance verdicts and run manifests for all 258 registered cells |
-| `replication/results/analysis_final/` | `report.md`, `numbers.json`, figures and LaTeX tables used in the paper |
+| `replication/results/results_open/` | Per-instance verdicts and run manifests for all 258 registered cells (240 with distinct requests; the 18 seed-0 thinking style-subset cells repeat requests of the seed-0 full-set cells) |
+| `replication/results/analysis_final/` | `report.md`, `numbers.json`, `extras.json` (analyses added after data collection), figures and LaTeX tables used in the paper |
 | `replication/results/logs/` | SLURM and vLLM server logs |
 | `replication/jobs/` | SLURM job scripts and cell lists |
+| `replication/COMMIT_MAP.md` | Maps the code commits recorded in run manifests to this repository's history |
 | `scripts/run_open.py` | Driver for open-weight judges served by vLLM |
 | `src/judges/vllm_judge.py`, `src/strategies/style_mitigation.py` | vLLM client and the S9/S10 strategies |
 | `analysis_open/` | Analysis, figures, tables, S9 checks and an independent re-computation |
 | everything else | The original study's code at upstream commit `6ff578c` (see `README_UPSTREAM.md`) |
 
-The full cache of 57,248 judge calls (request, response, reasoning trace, finish reason, token counts)
+The results comprise 69,975 judge requests, of which 57,248 are distinct model calls (the rest repeat an
+identical earlier request, e.g. S1's first call is B0's request). The full cache of these 57,248 calls
+(request, response, reasoning trace, finish reason, token counts)
 is attached to the GitHub release as `cache_open.tar.gz`.
 
 ## Reproduce the numbers (no GPU needed)
@@ -41,7 +44,8 @@ is attached to the GitHub release as `cache_open.tar.gz`.
 ```bash
 python analysis_open/analyze.py replication/results/results_open out
 python analysis_open/figures.py out/numbers.json out/figures
-python analysis_open/tables.py  out/numbers.json out/tables
+python analysis_open/extras.py replication/results/results_open out/numbers.json out
+python analysis_open/tables.py  out/numbers.json out/tables out/extras.json
 python analysis_open/verify_independent.py replication/results/results_open out/numbers.json
 ```
 
@@ -66,4 +70,4 @@ replaced by `$WORKDIR`, `$HOME` and `$VLLM_ENV`.
 
 ## License
 
-Code: MIT (`LICENSE`). Data: CC BY 4.0 (`LICENSE-DATA.md`).
+Code: MIT (`LICENSE`). Data: CC BY 4.0, with source licenses and the Llama 3.3 notice in `LICENSE-DATA.md`.

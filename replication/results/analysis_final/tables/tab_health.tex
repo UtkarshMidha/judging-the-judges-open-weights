@@ -1,21 +1,21 @@
 \begin{table}[t]
 \centering\small
-\caption{Run health, all registered cells. Parse failures follow the original rule (scored as tie); truncated = calls that hit \texttt{max\_tokens}.}
+\caption{Run health. Cells with distinct requests (240; the 18 registered seed-0 thinking style-subset cells repeat requests of the seed-0 full-set cells and are not counted again). Requests = judge requests (S1 and S8 send two per row); 57,248 of the 69,975 are distinct, the rest are answered from the cache. Parse failures follow the original rule (scored as tie); truncated = requests that hit \texttt{max\_tokens}.}
 \label{tab:health}
-\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrrr}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrrrr}
 \toprule
-Judge & Mode & Cells & Calls & Errors & Parse-fail rows & Truncated & Out tok/call \\
+Judge & Mode & Cells & Rows & Requests & Errors & Parse-fail rows & Truncated & Out tok/req. \\
 \midrule
-Qwen3.5-4B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 29 & 5 & 204 \\
-Qwen3.5-4B & non-think, vendor & 18 & 2,100 & 0 & 14 & 0 & 218 \\
-Qwen3.5-4B & think, vendor & 30 & 8,225 & 0 & 35 & 0 & 2,731 \\
-Qwen3.5-9B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 67 & 14 & 235 \\
-Qwen3.5-9B & non-think, vendor & 18 & 2,100 & 0 & 4 & 0 & 223 \\
-Qwen3.5-9B & think, vendor & 30 & 8,225 & 0 & 22 & 0 & 2,588 \\
-Qwen3.5-27B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 26 & 15 & 228 \\
-Qwen3.5-27B & non-think, vendor & 18 & 2,100 & 0 & 14 & 0 & 230 \\
-Qwen3.5-27B & think, vendor & 30 & 8,225 & 0 & 13 & 0 & 2,260 \\
-Llama-3.3-70B & non-think, $T{=}0.1$ & 24 & 9,750 & 0 & 4 & 3 & 138 \\
+Qwen3.5-4B & non-think, $T{=}0.1$ & 24 & 7,800 & 9,750 & 0 & 29 & 5 & 204 \\
+Qwen3.5-4B & non-think, vendor & 18 & 1,800 & 2,100 & 0 & 14 & 0 & 218 \\
+Qwen3.5-4B & think, vendor & 30 & 7,050 & 8,225 & 0 & 35 & 0 & 2,731 \\
+Qwen3.5-9B & non-think, $T{=}0.1$ & 24 & 7,800 & 9,750 & 0 & 67 & 14 & 235 \\
+Qwen3.5-9B & non-think, vendor & 18 & 1,800 & 2,100 & 0 & 4 & 0 & 223 \\
+Qwen3.5-9B & think, vendor & 30 & 7,050 & 8,225 & 0 & 22 & 0 & 2,588 \\
+Qwen3.5-27B & non-think, $T{=}0.1$ & 24 & 7,800 & 9,750 & 0 & 26 & 15 & 228 \\
+Qwen3.5-27B & non-think, vendor & 18 & 1,800 & 2,100 & 0 & 14 & 0 & 230 \\
+Qwen3.5-27B & think, vendor & 30 & 7,050 & 8,225 & 0 & 13 & 0 & 2,260 \\
+Llama-3.3-70B & non-think, $T{=}0.1$ & 24 & 7,800 & 9,750 & 0 & 4 & 3 & 138 \\
 \bottomrule
 \end{tabular}\end{adjustbox}
 \end{table}

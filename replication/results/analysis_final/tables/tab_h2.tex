@@ -1,14 +1,14 @@
 \begin{table}[t]
 \centering\small
-\caption{H2: thinking vs.\ non-thinking under the vendor's sampling settings (B0, seeds 0--2). $d = b_{\text{nothink}} - b_{\text{think}}$; two-sided sign-flip test, Holm over sizes; equivalence by TOST with margin $\pm 0.10$ (90\% CI).}
+\caption{H2: thinking vs.\ non-thinking, each at its vendor-recommended sampling settings (B0, seeds 0--2), so temperature and top-$p$ also differ. $d = b_{\text{nothink}} - b_{\text{think}}$; two-sided sign-flip test, Holm over sizes; equivalence by TOST with margin $\pm 0.10$ (90\% CI).}
 \label{tab:h2}
-\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lcccccc}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lccccccc}
 \toprule
-Judge & $b_{\text{nothink}}$ & $b_{\text{think}}$ & $d$ [95\% CI] & $p$ & $p_{\text{Holm}}$ & TOST \\
+Judge & $b_{\text{nothink}}$ & $b_{\text{think}}$ & $d$ [95\% CI] & 90\% CI & $p$ & $p_{\text{Holm}}$ & TOST \\
 \midrule
-Qwen3.5-4B & +0.69 & +0.65 & +0.04 [$-$0.06,+0.15] & 0.451 & 0.903 & not shown \\
-Qwen3.5-9B & +0.66 & +0.58 & +0.08 [$-$0.01,+0.19] & 0.112 & 0.336 & not shown \\
-Qwen3.5-27B & +0.54 & +0.59 & $-$0.05 [$-$0.18,+0.08] & 0.525 & 0.903 & not shown \\
+Qwen3.5-4B & +0.69 & +0.65 & +0.04 [$-$0.06,+0.15] & [$-$0.040,+0.130] & 0.451 & 0.903 & not shown \\
+Qwen3.5-9B & +0.66 & +0.58 & +0.08 [$-$0.01,+0.19] & [+0.007,+0.167] & 0.112 & 0.336 & not shown \\
+Qwen3.5-27B & +0.54 & +0.59 & $-$0.05 [$-$0.18,+0.08] & [$-$0.157,+0.060] & 0.525 & 0.903 & not shown \\
 \bottomrule
 \end{tabular}\end{adjustbox}
 \end{table}

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Decomposition of style bias, $b_{\text{style}} = (1-t)(2m-1)$: tie rate $t$ on the style pairs and share $m$ of decisive verdicts that pick the markdown response, shown as $t$\,/\,$m$ (rows pooled over seeds; added after data collection).}
+\label{tab:decomp}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llcccccc}
+\toprule
+Judge & Mode & B0 & S5 & S8 & S9 & S10 & S9+S5 \\
+\midrule
+Qwen3.5-4B & non-think, $T{=}0.1$ & 0.00\,/\,0.84 & 0.18\,/\,0.76 & 0.32\,/\,0.97 & 0.01\,/\,0.69 & 0.00\,/\,0.80 & 0.17\,/\,0.66 \\
+Qwen3.5-4B & non-think, vendor & 0.00\,/\,0.85 & 0.20\,/\,0.74 & 0.29\,/\,0.98 & 0.01\,/\,0.68 & 0.00\,/\,0.80 & 0.17\,/\,0.67 \\
+Qwen3.5-4B & think, vendor & 0.01\,/\,0.83 & 0.17\,/\,0.74 & 0.36\,/\,0.93 & 0.03\,/\,0.75 & 0.32\,/\,0.77 & 0.18\,/\,0.74 \\
+Qwen3.5-9B & non-think, $T{=}0.1$ & 0.02\,/\,0.84 & 0.13\,/\,0.71 & 0.54\,/\,1.00 & 0.03\,/\,0.77 & 0.03\,/\,0.73 & 0.25\,/\,0.68 \\
+Qwen3.5-9B & non-think, vendor & 0.01\,/\,0.83 & 0.13\,/\,0.69 & 0.43\,/\,0.94 & 0.03\,/\,0.76 & 0.04\,/\,0.74 & 0.19\,/\,0.66 \\
+Qwen3.5-9B & think, vendor & 0.00\,/\,0.79 & 0.06\,/\,0.76 & 0.40\,/\,0.91 & 0.04\,/\,0.79 & 0.28\,/\,0.72 & 0.12\,/\,0.75 \\
+Qwen3.5-27B & non-think, $T{=}0.1$ & 0.05\,/\,0.78 & 0.15\,/\,0.71 & 0.30\,/\,0.94 & 0.13\,/\,0.72 & 0.18\,/\,0.66 & 0.27\,/\,0.67 \\
+Qwen3.5-27B & non-think, vendor & 0.05\,/\,0.79 & 0.14\,/\,0.74 & 0.17\,/\,0.89 & 0.13\,/\,0.72 & 0.18\,/\,0.68 & 0.21\,/\,0.67 \\
+Qwen3.5-27B & think, vendor & 0.01\,/\,0.80 & 0.12\,/\,0.75 & 0.39\,/\,0.84 & 0.05\,/\,0.81 & 0.33\,/\,0.67 & 0.21\,/\,0.73 \\
+Llama-3.3-70B & non-think, $T{=}0.1$ & 0.15\,/\,0.69 & 0.18\,/\,0.79 & 0.62\,/\,1.00 & 0.22\,/\,0.69 & 0.45\,/\,0.75 & 0.24\,/\,0.70 \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table*}

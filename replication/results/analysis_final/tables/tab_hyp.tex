@@ -1,34 +1,26 @@
 \begin{table*}[t]
 \centering\small\setlength{\tabcolsep}{3pt}
-\caption{Pre-registered confirmatory tests. H1/H1b: one-sided sign-flip test over 50 question clusters of $d_q = s_q(\text{B0}) - s_q(\text{arm})$, Holm within family. H1-acc: S9 minus B0 MT-Bench agreement, one-sided 95\% paired-bootstrap lower bound vs.\ margin $-0.03$, Holm. For H1-acc the $b$ columns hold B0 and S9 agreement. Not applicable: B0 $b_{\text{style}}\le 0$.}
+\caption{Pre-registered confirmatory tests of style-bias reduction. One-sided sign-flip test over 50 question clusters of $d_q = s_q(\text{B0}) - s_q(\text{arm})$, Holm within each family of seven cells (the registered family of six plus Llama; with six, every decision is unchanged, Appendix~\ref{app:deviations}). Not supported means inconclusive: no cell passes TOST equivalence at $\pm0.10$ (90\% CI).}
 \label{tab:hyp}
-\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llcccccc}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llccccccc}
 \toprule
-Test & Judge / mode & $b$(B0) & $b$(arm) & mean $d$ [95\% CI] & $p$ & $p_{\text{Holm}}$ & Outcome \\
+Test & Judge / mode & $b$(B0) & $b$(arm) & mean $d$ [95\% CI] & 90\% CI & $p$ & $p_{\text{Holm}}$ & Outcome \\
 \midrule
-H1: S9 & Qwen3.5-4B, non-think, $T{=}0.1$ & +0.68 & +0.37 & +0.31 [+0.16,+0.47] & $<$0.001 & 0.001 & supported, substantial \\
-H1: S9 & Qwen3.5-4B, think, vendor & +0.65 & +0.48 & +0.17 [+0.05,+0.31] & 0.007 & 0.040 & supported \\
-H1: S9 & Qwen3.5-9B, non-think, $T{=}0.1$ & +0.66 & +0.53 & +0.13 [+0.01,+0.26] & 0.033 & 0.165 & not supported \\
-H1: S9 & Qwen3.5-9B, think, vendor & +0.58 & +0.55 & +0.02 [$-$0.09,+0.13] & 0.366 & 1.000 & not supported \\
-H1: S9 & Qwen3.5-27B, non-think, $T{=}0.1$ & +0.53 & +0.39 & +0.14 [$-$0.01,+0.29] & 0.049 & 0.196 & not supported \\
-H1: S9 & Qwen3.5-27B, think, vendor & +0.59 & +0.58 & +0.01 [$-$0.10,+0.12] & 0.456 & 1.000 & not supported \\
-H1: S9 & Llama-3.3-70B, non-think, $T{=}0.1$ & +0.33 & +0.30 & +0.03 [$-$0.06,+0.13] & 0.339 & 1.000 & not supported \\
+H1: S9 & Qwen3.5-4B, non-think, $T{=}0.1$ & +0.68 & +0.37 & +0.31 [+0.16,+0.47] & [+0.180,+0.440] & $<$0.001 & 0.001 & supported, substantial \\
+H1: S9 & Qwen3.5-4B, think, vendor & +0.65 & +0.48 & +0.17 [+0.05,+0.31] & [+0.063,+0.290] & 0.007 & 0.040 & supported \\
+H1: S9 & Qwen3.5-9B, non-think, $T{=}0.1$ & +0.66 & +0.53 & +0.13 [+0.01,+0.26] & [+0.030,+0.230] & 0.033 & 0.165 & inconclusive \\
+H1: S9 & Qwen3.5-9B, think, vendor & +0.58 & +0.55 & +0.02 [$-$0.09,+0.13] & [$-$0.073,+0.113] & 0.366 & 1.000 & inconclusive \\
+H1: S9 & Qwen3.5-27B, non-think, $T{=}0.1$ & +0.53 & +0.39 & +0.14 [$-$0.01,+0.29] & [+0.010,+0.260] & 0.049 & 0.196 & inconclusive \\
+H1: S9 & Qwen3.5-27B, think, vendor & +0.59 & +0.58 & +0.01 [$-$0.10,+0.12] & [$-$0.080,+0.103] & 0.456 & 1.000 & inconclusive \\
+H1: S9 & Llama-3.3-70B, non-think, $T{=}0.1$ & +0.33 & +0.30 & +0.03 [$-$0.06,+0.13] & [$-$0.050,+0.110] & 0.339 & 1.000 & inconclusive \\
 \midrule
-H1b: S10 & Qwen3.5-4B, non-think, $T{=}0.1$ & +0.68 & +0.60 & +0.08 [+0.02,+0.16] & 0.064 & 0.127 & not supported \\
-H1b: S10 & Qwen3.5-4B, think, vendor & +0.65 & +0.37 & +0.28 [+0.15,+0.41] & $<$0.001 & $<$0.001 & supported, substantial \\
-H1b: S10 & Qwen3.5-9B, non-think, $T{=}0.1$ & +0.66 & +0.45 & +0.21 [+0.11,+0.32] & $<$0.001 & $<$0.001 & supported, substantial \\
-H1b: S10 & Qwen3.5-9B, think, vendor & +0.58 & +0.32 & +0.26 [+0.11,+0.42] & 0.002 & 0.005 & supported, substantial \\
-H1b: S10 & Qwen3.5-27B, non-think, $T{=}0.1$ & +0.53 & +0.26 & +0.27 [+0.16,+0.40] & $<$0.001 & $<$0.001 & supported, substantial \\
-H1b: S10 & Qwen3.5-27B, think, vendor & +0.59 & +0.22 & +0.37 [+0.22,+0.52] & $<$0.001 & $<$0.001 & supported, substantial \\
-H1b: S10 & Llama-3.3-70B, non-think, $T{=}0.1$ & +0.33 & +0.27 & +0.06 [$-$0.05,+0.17] & 0.197 & 0.197 & not supported \\
-\midrule
-H1-acc & Qwen3.5-4B, non-think, $T{=}0.1$ & 0.618 & 0.613 & $-$0.005 (LB $-$0.018) & $<$0.001 & 0.007 & non-inferior \\
-H1-acc & Qwen3.5-4B, think, vendor & 0.635 & 0.625 & $-$0.010 (LB $-$0.028) & 0.046 & 0.173 & not shown \\
-H1-acc & Qwen3.5-9B, non-think, $T{=}0.1$ & 0.615 & 0.600 & $-$0.015 (LB $-$0.033) & 0.084 & 0.173 & not shown \\
-H1-acc & Qwen3.5-9B, think, vendor & 0.635 & 0.623 & $-$0.013 (LB $-$0.030) & 0.061 & 0.173 & not shown \\
-H1-acc & Qwen3.5-27B, non-think, $T{=}0.1$ & 0.637 & 0.630 & $-$0.007 (LB $-$0.020) & 0.005 & 0.032 & non-inferior \\
-H1-acc & Qwen3.5-27B, think, vendor & 0.655 & 0.640 & $-$0.015 (LB $-$0.028) & 0.043 & 0.173 & not shown \\
-H1-acc & Llama-3.3-70B, non-think, $T{=}0.1$ & 0.642 & 0.630 & $-$0.013 (LB $-$0.025) & 0.019 & 0.093 & not shown \\
+H1b: S10 & Qwen3.5-4B, non-think, $T{=}0.1$ & +0.68 & +0.60 & +0.08 [+0.02,+0.16] & [+0.020,+0.140] & 0.064 & 0.127 & inconclusive \\
+H1b: S10 & Qwen3.5-4B, think, vendor & +0.65 & +0.37 & +0.28 [+0.15,+0.41] & [+0.170,+0.390] & $<$0.001 & $<$0.001 & supported, substantial \\
+H1b: S10 & Qwen3.5-9B, non-think, $T{=}0.1$ & +0.66 & +0.45 & +0.21 [+0.11,+0.32] & [+0.120,+0.300] & $<$0.001 & $<$0.001 & supported, substantial \\
+H1b: S10 & Qwen3.5-9B, think, vendor & +0.58 & +0.32 & +0.26 [+0.11,+0.42] & [+0.127,+0.393] & 0.002 & 0.005 & supported, substantial \\
+H1b: S10 & Qwen3.5-27B, non-think, $T{=}0.1$ & +0.53 & +0.26 & +0.27 [+0.16,+0.40] & [+0.170,+0.380] & $<$0.001 & $<$0.001 & supported, substantial \\
+H1b: S10 & Qwen3.5-27B, think, vendor & +0.59 & +0.22 & +0.37 [+0.22,+0.52] & [+0.240,+0.493] & $<$0.001 & $<$0.001 & supported, substantial \\
+H1b: S10 & Llama-3.3-70B, non-think, $T{=}0.1$ & +0.33 & +0.27 & +0.06 [$-$0.05,+0.17] & [$-$0.030,+0.150] & 0.197 & 0.197 & inconclusive \\
 \bottomrule
 \end{tabular}\end{adjustbox}
 \end{table*}
